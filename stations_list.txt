@@ -1,9 +1,8 @@
-Saved 296 records
+Saved 295 records
 TLY|THALASSERY|Kannur|Kerala
 UHP|UDHAMPUR|Udhampur|Jammu & Kashmir
 JAT|JAMMU TAWI|Jammu|Jammu & Kashmir
 SIR|SIRHIND|Fatehgarh Sahib|Punjab
-MTP|METTUPALAYAM|Coimbatore|Tamil Nadu
 NDB|NANDURBAR|Nandurbar|Maharashtra
 DWK|DWARKA|Devbhumi Dwarka|Gujarat
 AKV|ANKLESHWAR|Bharuch|Gujarat
