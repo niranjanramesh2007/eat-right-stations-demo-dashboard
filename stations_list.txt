@@ -1,17 +1,6 @@
-Saved 295 records
+Saved 284 records
 TLY|THALASSERY|Kannur|Kerala
-UHP|UDHAMPUR|Udhampur|Jammu & Kashmir
-JAT|JAMMU TAWI|Jammu|Jammu & Kashmir
-SIR|SIRHIND|Fatehgarh Sahib|Punjab
-NDB|NANDURBAR|Nandurbar|Maharashtra
-DWK|DWARKA|Devbhumi Dwarka|Gujarat
-AKV|ANKLESHWAR|Bharuch|Gujarat
-VRL|VERAVAL|Gir Somnath|Gujarat
-BH|BHARUCH|Bharuch|Gujarat
 AY|AYODHYA DHAM|Ayodhya|Uttar Pradesh
-CDE|CHANDERIYA|Chittaurgarh|Rajasthan
-NBH|NIMBAHERA|Chittaurgarh|Rajasthan
-COR|CHITTAURGARH|Chittaurgarh|Rajasthan
 GAYA|GAYA|Gaya|Bihar
 BRC|VADODARA|Vadodara Municipal Corporation|Gujarat
 ASH|AISHBAGH|Lucknow|Uttar Pradesh

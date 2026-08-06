@@ -1,294 +1,283 @@
-﻿Extracted 294 records
+Extracted 282 records
 1 | THALASSERY | TLY | NSG-3 | SR | Kannur | Kerala
-2 | UDHAMPUR | UHP | NSG-4 | NR | Udhampur | Jammu & Kashmir
-3 | JAMMU TAWI | JAT | NSG-2 | NR | Jammu | Jammu & Kashmir
-4 | SIRHIND | SIR | NSG-4 | NR | Fatehgarh Sahib | Punjab
-5 | NANDURBAR | NDB | NSG-3 | WR | Nandurbar | Maharashtra
-6 | DWARKA | DWK | NSG-3 | WR | Devbhumi Dwarka | Gujarat
-7 | ANKLESHWAR | AKV | NSG-3 | WR | Bharuch | Gujarat
-8 | VERAVAL | VRL | NSG-3 | WR | Gir Somnath | Gujarat
-9 | BHARUCH | BH | NSG-3 | WR | Bharuch | Gujarat
-10 | AYODHYA DHAM | AY | NSG-1 | NR | Ayodhya | Uttar Pradesh
-11 | CHANDERIYA | CAN | NSG-5 | WR | Chittaurgarh | Rajasthan
-12 | NIMBAHERA | NBH | NSG-5 | WR | Chittaurgarh | Rajasthan
-13 | CHITTAURGARH | COR | NSG-3 | WR | Chittaurgarh | Rajasthan
-14 | GAYA | GAYA | NSG-2 | ECR | Gaya | Bihar
-15 | VADODARA | BRC | NSG-2 | WR | Vadodara Municipal Corporation | Gujarat
-16 | AISHBAGH | ASH | NSG-3 | NER | Lucknow | Uttar Pradesh
-17 | VISAKHAPATNAM | VSKP | NSG-1 | ECOR | Visakhapatnam | Andhra Pradesh
-18 | NEW TINSUKIA | NTSK | NSG-3 | NFR | Tinsukia | Assam
-19 | KAMAKHYA | KYQ | NSG-2 | NFR | Kamrup Metropolitan Dist. | Assam
-20 | MAHESANA | MSH | NSG-3 | WR | Mahesana | Gujarat
-21 | SABARMATI | SBT | NSG-5 | WR | Ahmedabad | Gujarat
-22 | AHMADNAGAR | ANG | NSG-3 | CR | Ahmadnagar | Maharashtra
-23 | CHINCHWAD | CCH | SG-3 | CR | Pune | Maharashtra
-24 | DAUND | DD | NSG-3 | CR | Pune | Maharashtra
-25 | KOPARGAON | KPG | NSG-3 | CR | Ahmadnagar | Maharashtra
-26 | SAINAGAR SHIRDI | SNSI | NSG-3 | CR | Ahmadnagar | Maharashtra
-27 | SATARA | STR | NSG-4 | CR | Satara | Maharashtra
-28 | KAYAMKULAM | KYJ | NSG-3 | SR | Alappuzha | Kerala
-29 | MIRAJ | MRJ | NSG-3 | CR | Sangli | Maharashtra
-30 | SHIVAJINAGAR | SVJR | SG-3 | CR | Pune | Maharashtra
-31 | KOLHAPUR | KOP | NSG-3 | CR | Kolhapur | Maharashtra
-32 | PUNE | PUNE | NSG-1 | CR | Pune | Maharashtra
-33 | RAIPUR | R | NSG-2 | SECR | Raipur | Chhattisgarh
-34 | DURG | DURG | NSG-2 | SECR | Durg | Chhattisgarh
-35 | BILASPUR | BSP | NSG-2 | SECR | Bilaspur | Chhattisgarh
-36 | HAJIPUR | HJP | NSG-2 | ECR | Vaishali | Bihar
-37 | CHERTALA | SRTL | NSG-4 | SR | Alappuzha | Kerala
-38 | PUNALUR | PUU | NSG-6 | SR | Kollam | Kerala
-39 | SALEM | SA | NSG-2 | SR | Salem | Tamil Nadu
-40 | KASGANJ | KSJ | NSG-4 | NER | Kasganj | Uttar Pradesh
-41 | VIJAYAWADA | BZA | NSG-1 | ECOR | N T R | Andhra Pradesh
-42 | UDAIPUR CITY | UDZ | NSG-2 | NWR | Udaipur | Rajasthan
-43 | BAREILLY | BRY | NSG-3 | NER | Bareilly | Uttar Pradesh
-44 | FATEHABAD CHANDRAWATIGANJ | FTD | NSG-6 | WR | Indore | Madhya Pradesh
-45 | GAUTAMPURA ROAD | GPX | HG-3 | WR | Indore | Madhya Pradesh
-46 | DAMOH | DMO | NSG-3 | WCR | Damoh | Madhya Pradesh
-47 | RUTHIYAI | RTA | NSG-5 | WCR | Guna | Madhya Pradesh
-48 | AGRA FORT | AF | NSG-3 | NCR | Agra | Uttar Pradesh
-49 | ACHHNERA | AH | NSG-5 | NCR | Agra | Uttar Pradesh
-50 | CHHAYAPURI | CYI | NSG-6 | WR | Vadodara | Gujarat
-51 | GURUVAYUR | GUV | NSG-4 | SR | Thrissur | Kerala
-52 | KOTTARAKARA | KKZ | NSG-6 | SR | Kollam | Kerala
-53 | DHOLPUR | DHO | NSG-4 | NCR | Agra | Uttar Pradesh
-54 | GODHRA | GDA | NSG-4 | WR | GODHRA(PANCHMAHAL) | Gujarat
-55 | RAJA KI MANDI | RKM | NSG-4 | NCR | Agra | Uttar Pradesh
-56 | MATHURA | MTJ | NSG-2 | NCR | Mathura | Uttar Pradesh
-57 | KOSIKALAN | KSV | NSG-4 | NCR | Mathura | Uttar Pradesh
-58 | GUNA | GUNA | NSG-4 | WCR | Guna | Madhya Pradesh
-59 | IDGAH | IDH | NSG-4 | NCR | Agra | Uttar Pradesh
-60 | RANCHI | RNC | NSG-2 | SER | Ranchi | Jharkhand
-61 | KOLKATA | KOAA | NSG-2 | ER | Kolkata | West Bengal
-62 | HATIA | HTE | NSG-3 | SER | Ranchi | Jharkhand
-63 | BOKARO STEEL CITY | BKSC | NSG-3 | SER | Bokaro | Jharkhand
-64 | TATANAGAR | TATA | NSG-2 | SER | Purbi Singhbhum | Jharkhand
-65 | KHARAGPUR | KGP | NSG-2 | SER | Paschim Mednipur | West Bengal
-66 | BERHAMPORE COURT | BPC | NSG-3 | ER | Murshidabad | West Bengal
-67 | MURSHIDABAD | MBB | NSG-5 | ER | Murshidabad | West Bengal
-68 | QUILANDI | QLD | NSG-3 | SR | Kozhikode | Kerala
-69 | FEROK | FK | NSG-5 | SR | Kozhikode | Kerala
-70 | ANGADIPURAM | AAM | NSG-5 | SR | Malappuram | Kerala
-71 | KUTTIPPURAM | KTU | NSG-4 | SR | Malappuram | Kerala
-72 | WADAKKANCHEY | WKI | NSG-5 | SR | Thrissur | Kerala
-73 | BHUJ | BHUJ | NSG-3 | WR | BHUJ(KUTCHH) | Gujarat
-74 | PALANPUR | PNU | NSG-3 | WR | BANASKANTHA | Gujarat
-75 | GANDHIDHAM | GIM | NSG-3 | WR | BHUJ(KUTCHH) | Gujarat
-76 | MORADABAD | MB | NSG-3 | NR | Moradabad | Uttar Pradesh
-77 | TUNDLA | TDL | NSG-3 | NCR | Firozabad | Uttar Pradesh
-78 | SEWAGRAM | SEGM | NSG-4 | WR | Wardha | Maharashtra
-79 | WARDHA | WR | NSG-3 | WR | Wardha | Maharashtra
-80 | BALLARSHAH | BPQ | NSG-3 | CR | Chandrapur | Maharashtra
-81 | CHANDRAPUR | CD | NSG-4 | CR | Chandrapur | Maharashtra
-82 | KHURAI | KYE | NSG-5 | WCR | Sagar | Madhya Pradesh
-83 | MAKRONIA | MKRN | NSG-5 | WCR | Sagar | Madhya Pradesh
-84 | PRAYAGRAJ RAMBAGH | PRRB | NSG-4 | NCR | Prayagraj | Uttar Pradesh
-85 | HARDOI | HRI | NSG-3 | NR | Hardoi | Uttar Pradesh
-86 | GONDIA | GY | NSG-3 | SECR | Gondiya | Maharashtra
-87 | WANKANER | WKR | NSG-5 | WR | Rajkot | Gujarat
-88 | BOTAD | BTD | NSG-4 | WR | Botad | Gujarat
-89 | AMALNER | AN | NSG-5 | WR | Jalgaon | Maharashtra
-90 | DONDAICHA | DDE | NSG-4 | WR | Dhule | Maharashtra
-91 | ORAI | ORAI | NSG-4 | NCR | Jalaun | Uttar Pradesh
-92 | VADNAGAR | VDG | NSG-6 | WR | Mahesana | Gujarat
-93 | PAYYANUR | PAY | NSG-3 | SR | Kannur | Kerala
-94 | PAYANGADI | PAZ | NSG-5 | SR | Kannur | Kerala
-95 | HOSHIARPUR | HSX | NSG-5 | NR | Hoshiarpur | Punjab
-96 | MALDA TOWN | MLDT | NSG-3 | ER | Maldah | West Bengal
-97 | KHALTIPUR | KTJ | NSG-5 | ER | Maldah | West Bengal
-98 | JALANDHAR CITY | JUC | NSG-2 | NR | Jalandhar | Punjab
-99 | ANANDPUR SAHIB | ANSB | NSG-5 | NR | Rupnagar | Punjab
-100 | NAGDA | NAD | NSG-4 | WR | Ujjain | Madhya Pradesh
-101 | UJJAIN | UJN | NSG-2 | WR | Ujjain | Madhya Pradesh
-102 | JAORA | JAO | NSG-5 | WR | Ratlam | Madhya Pradesh
-103 | CHANDIGARH | CDG | NSG-2 | NR | Chandigarh | Chandigarh
-104 | RAJPURA | RPJ | NSG-4 | NR | Patiala | Punjab
-105 | DHURI | DUI | NSG-5 | NR | Sangrur | Punjab
-106 | ARIYALUR | ALU | NSG-5 | SR | Ariyalur | Tamil Nadu
-107 | MAHIM | MM | SG-1 | WR | Greater Mumbai | Maharashtra
-108 | SHEGAON | SEG | NSG-3 | CR | Buldana | Maharashtra
-109 | NASHIK ROAD | NK | NSG-2 | CR | Nashik | Maharashtra
-110 | ANDHERI | ADH | SG-1 | WR | Greater Mumbai | Maharashtra
-111 | MAHALAXMI | MX | SG-2 | WR | Greater Mumbai | Maharashtra
-112 | BORIVALI | BVI | SG-1 | WR | Greater Mumbai | Maharashtra
-113 | MATUNGA ROAD | MRU | SG-2 | WR | Greater Mumbai | Maharashtra
-114 | GRANT ROAD | GTR | SG-2 | WR | Greater Mumbai | Maharashtra
-115 | CHURCHGATE | CCG | SG-1 | WR | Greater Mumbai | Maharashtra
-116 | BHAYANDER | BYR | SG-1 | WR | Mira Bhayander Municipal Corporation (Thane Zone-7) | Maharashtra
-117 | JOGESHWARI | JOS | SG-1 | WR | Greater Mumbai | Maharashtra
-118 | PRABHADEVI | PBHD | SG-2 | WR | Greater Mumbai | Maharashtra
-119 | GOREGAON | GMN | SG-1 | WR | Greater Mumbai | Maharashtra
-120 | DAHISAR | DIC | SG-1 | WR | Greater Mumbai | Maharashtra
-121 | DADAR | DDR | NSG-1 | WR | Greater Mumbai | Maharashtra
-122 | BANDRA TERMINUS | BDTS | NSG-2 | WR | Greater Mumbai | Maharashtra
-123 | NALLASOPARA | NSP | SG-1 | WR | Palghar | Maharashtra
-124 | BANDRA LOCAL | BA | NSG-2 | WR | Greater Mumbai | Maharashtra
-125 | KANDIVALI | KILE | SG-1 | WR | Greater Mumbai | Maharashtra
-126 | MALAD | MDD | SG-1 | WR | Greater Mumbai | Maharashtra
-127 | VASAI ROAD | BSR | SG-1 | WR | Greater Mumbai | Maharashtra
-128 | VIRAR | VR | SG-1 | WR | Palghar | Maharashtra
-129 | MARINE LINE | MEL | SG-2 | WR | Greater Mumbai | Maharashtra
-130 | CHARNI ROAD | CYR | SG-2 | WR | Greater Mumbai | Maharashtra
-131 | SANTACRUZ | STC | SG-1 | WR | Greater Mumbai | Maharashtra
-132 | NAIGAON | NIG | SG-2 | WR | Palghar | Maharashtra
-133 | MUMBAI CENTRAL | MMCT | NSG-1 | WR | Greater Mumbai | Maharashtra
-134 | VILE PARLEY | VLP | SG-1 | WR | Greater Mumbai | Maharashtra
-135 | KHAR ROAD | KHAR | SG-1 | WR | Greater Mumbai | Maharashtra
-136 | LOWER PAREL | PL | SG-2 | WR | Greater Mumbai | Maharashtra
-137 | ROORKEE | RK | NSG-3 | NR | Hardwar | Uttarakhand
-138 | YOG NAGRI RISHIKESH | YNRK | NSG-5 | NR | Dehradun | Uttarakhand
-139 | HARIDWAR | HW | NSG-2 | NR | Hardwar | Uttarakhand
-140 | NEW DELHI | NDLS | NSG-1 | NR | New Delhi | Delhi
-141 | OLD DELHI | DLI | NSG-1 | NR | New Delhi | Delhi
-142 | HAZRAT NIZAMUDDIN | NZM | NSG-1 | NR | New Delhi | Delhi
-143 | ANAND VIHAR TERMINAL | ANVT | NSG-2 | NR | New Delhi | Delhi
-144 | DELHI SHAHDARA | DSA | NSG-3 | NR | New Delhi | Delhi
-145 | DELHI CANTT | DEC | NSG-3 | NR | New Delhi | Delhi
-146 | CHARBAGH  LUCKNOW | LKO | NSG-2 | NR | Lucknow | Uttar Pradesh
-147 | DELHI SARAI ROHILLA | DEE | NSG-2 | NR | New Delhi | Delhi
-148 | OKHLA | OKA | NSG-5 | NR | New Delhi | Delhi
-149 | LALKUAN | LKU | NSG-4 | NER | Nainital | Uttarakhand
-150 | MANINAGAR | MAN | NSG-4 | WR | Ahmedabad | Gujarat
-151 | TALALA | TAV | NSG-6 | WR | Gir Somnath | Gujarat
-152 | UNJHA | UJA | NSG-4 | WR | Mahesana | Gujarat
-153 | KATHGODAM | KGM | NSG-3 | NER | Nainital | Uttarakhand
-154 | NILAMBUR | NIL | NSG-5 | SR | Palakkad | Kerala
-155 | PALAKKAD TOWN | PGTN | NSG-5 | SR | Palakkad | Kerala
-156 | LALITPUR | LAR | NSG-4 | NCR | Lalitpur | Uttar Pradesh
-157 | PATHANKOT CANTT STATION | PTKC | NSG-3 | NR | Pathankot | Punjab
-158 | OTTAPALAM | OTP | NSG-3 | SR | Palakkad | Kerala
-159 | SAWAI MADHOPUR RAILWAY | SWM | NSG-3 | WCR | Sawai Madhopur | Rajasthan
-160 | AJMER | AII | NSG-2 | NWR | Ajmer | Rajasthan
-161 | JAIPUR | JP | NSG-2 | NWR | Jaipur | Rajasthan
-162 | DEORIA | DEOS | NSG-3 | NER | Gorakhpur | Uttar Pradesh
-163 | GORAKHPUR | GKP | NSG-1 | NER | Gorakhpur | Uttar Pradesh
-164 | PRAYAGRAJ | PRYJ | NSG-2 | NCR | Prayagraj | Uttar Pradesh
-165 | TRIPUNITHURA | TRTR | NSG-5 | SR | Ernakulam | Kerala
-166 | BATHINDA | BTI | NSG-3 | NR | Bathinda | Punjab
-167 | PALANI | PLNI | NSG-4 | SR | Dindigul | Tamil Nadu
-168 | THOOTHUKUDI | TN | NSG-3 | SR | Thoothukkudi | Tamil Nadu
-169 | SENGOTTAI | SCT | NSG-5 | SR | Tirunelveli | Tamil Nadu
-170 | TENKASI | TSI | NSG-3 | SR | Tirunelveli | Tamil Nadu
-171 | KURDUWADI | KWV | NSG-4 | CR | Solapur | Maharashtra
-172 | GANGAPUR ROAD | GUR | NSG-3 | CR | Solapur | Maharashtra
-173 | AKKALKOT | AKOR | NSG-5 | CR | Solapur | Maharashtra
-174 | PANDHARPUR | PVR | NSG-4 | CR | Solapur | Maharashtra
-175 | LATUR | LUR | NSG-4 | CR | Solapur | Maharashtra
-176 | DHARASHIV | DRSV | NSG-5 | CR | Dharashiv | Maharashtra
-177 | WADI | WADI | NSG-4 | CR | Kalaburagi | Karnataka
-178 | SOLAPUR | SUR | NSG-2 | CR | Solapur | Maharashtra
-179 | NAGERCOIL | NCJ | NSG-3 | SR | Kanyakumari | Tamil Nadu
-180 | TIRUVALLA | TRVL | NSG-3 | SR | Pathanamthitta | Kerala
-181 | BHAKTI NAGAR | BKNG | NSG-5 | WR | Rajkot | Gujarat
-182 | HAPA | HAPA | NSG-5 | WR | Jamnagar | Gujarat
-183 | NEW ALIPURDUAR | NOQ | NSG-3 | NFR | Alipurduar | West Bengal
-184 | KOKRAJHAR | KOJ | NSG-4 | NFR | Kokrajhar | Assam
-185 | FALAKATA | FLK | NSG-5 | NFR | Alipurduar | West Bengal
-186 | GOLAKGANJ | GKJ | NSG-6 | NFR | Dhubri | Assam
-187 | NEW COOCHBEHAR | NCB | NSG-3 | NFR | Coochbehar | West Bengal
-188 | BINNAGURI | BNV | NSG-5 | NFR | Alipurduar | West Bengal
-189 | DINHATA | DHH | NSG-5 | NFR | Coochbehar | West Bengal
-190 | DHUPGURI | DQG | NSG-4 | NFR | Jalpaiguri | West Bengal
-191 | TRIVANDRUM CENTRAL | TVC | NSG-2 | SR | Thiruvananthapuram | Kerala
-192 | JALPAIGURI ROAD | JPE | NSG-5 | NFR | Jalpaiguri | West Bengal
-193 | NEW MAL JN | NMZ | NSG-5 | NFR | Jalpaiguri | West Bengal
-194 | ALAPPUZHA | ALLP | NSG-3 | SR | Alappuzha | Kerala
-195 | SION | SIN | SG-1 | CR | Navi Mumbai Municipal Corporation (Thane Zone-4) | Maharashtra
-196 | MATUNGA | MTN | SG-2 | CR | Bhiwandi Municipal Corporation (Thane Zone-5) | Maharashtra
-197 | CHINCHPOKLI | CHG | SG-2 | CR | Navi Mumbai Municipal Corporation (Thane Zone-2) | Maharashtra
-198 | DIMAPUR | DMV | NSG-3 | NFR | Dimapur | Nagaland
-199 | BYCULLA | BY | SG-2 | CR | Navi Mumbai Municipal Corporation (Thane Zone-3) | Maharashtra
-200 | MASJID | MSD | SG-2 | CR | Greater Mumbai | Maharashtra
-201 | CHHATRAPATI SHIVAJI MAHARAJ TERMINUS | CSTM | NSG-1 | CR | Greater Mumbai | Maharashtra
-202 | DADAR | DDR | NSG-1 | WR | Greater Mumbai | Maharashtra
-203 | CURREY ROAD | CRD | SG-2 | CR | Greater Mumbai | Maharashtra
-204 | GHATKOPAR STATION | GC | SG-1 | CR | Greater Mumbai | Maharashtra
-205 | VARKALA | VAK | NSG-3 | SR | Thiruvananthapuram | Kerala
-206 | THIRUVANANTHAPURAM PETTAH | TVP | NSG-6 | SR | Thiruvananthapuram | Kerala
-207 | THIRUVANANTHAPURAM NORTH | TVCN | NSG-3 | SR | Thiruvananthapuram | Kerala
-208 | PAREL | PR | SG-3 | CR | Kalyan Tahashil (Thane Zone-8) | Maharashtra
-209 | BHANDUP STATION | BND | SG-1 | CR | Greater Mumbai | Maharashtra
-210 | VIKHROLI STATION | VK | SG-1 | CR | Greater Mumbai | Maharashtra
-211 | VIDYAVIHAR STATION | VVH | SG-2 | CR | Thane Municipal Corporation (Thane Zone-1) | Maharashtra
-212 | ERNAKULAM TOWN | ERN | NSG-2 | SR | Ernakulam | Kerala
-213 | AMBALAPUZHA | AMPA | NSG-5 | SR | Alappuzha | Kerala
-214 | MANGALORE CENTRAL | MAQ | NSG-2 | SR | Dakshina Kannada | Karnataka
-215 | MANGALORE | MAJN | NSG-3 | SR | Dakshina Kannada | Karnataka
-216 | ERODE | ETW | NSG-2 | SR | Erode | Tamil Nadu
-217 | MULUND STATION | MLND | SG-1 | CR | Navi Mumbai Municipal Corporation (Thane Zone-3) | Maharashtra
-218 | KALVA STATION | KLVA | SG-2 | CR | Navi Mumbai Municipal Corporation (Thane Zone-3) | Maharashtra
-219 | THANE | TNA | NSG-1 | CR | Navi Mumbai Municipal Corporation (Thane Zone-4) | Maharashtra
-220 | MAVELIKARA | MVLK | NSG-5 | SR | Alappuzha | Kerala
-221 | PARASSALA | PASA | NSG-5 | SR | Thiruvananthapuram | Kerala
-222 | KOLLAM | QLN | NSG-2 | SR | Kollam | Kerala
-223 | CHANGANACHERI | CGY | NSG-4 | SR | Kottayam | Kerala
-224 | ALUVA | AWY | NSG-3 | SR | Ernakulam | Kerala
-225 | THRISSUR | TCR | NSG-2 | SR | Thrissur | Kerala
-226 | ERNAKULAM | ERS | NSG-2 | SR | Ernakulam | Kerala
-227 | KARUNAGAPPALLY | KPY | NSG-4 | SR | Kollam | Kerala
-228 | CHENGANNUR | CNGR | NSG-3 | SR | Alappuzha | Kerala
-229 | VILLIVAKKAM | VLK | SG-3 | SR | Thiruvallur | Tamil Nadu
-230 | SANDHURST ROAD | SNRD | SG-2 | CR | Greater Mumbai | Maharashtra
-231 | KURLA | CLA | SG-1 | CR | Greater Mumbai | Maharashtra
-232 | KANJURMARG | KJRD | SG-2 | CR | Greater Mumbai | Maharashtra
-233 | ANAND | ANND | NSG-3 | WR | Anand | Gujarat
-234 | PURATCHI THALAIVAR DR MG RAMACHANDRAN CENTRAL | MAS | NSG-1 | SR | Chennai | Tamil Nadu
-235 | VANIYAMBADI | VN | NSG-5 | SR | Vellore | Tamil Nadu
-236 | RAJAPALAYAM | RJPM | NSG-4 | SR | Virudhunagar | Tamil Nadu
-237 | PARAPANANGADI | PGI | NSG-5 | SR | Malappuram | Kerala
-238 | MOORE MARKET COMPLEX-CHENNAI | MASS | SG-2 | SR | Chennai | Tamil Nadu
-239 | CHENNAI BEACH | MSB | NSG-2 | SR | Chennai | Tamil Nadu
-240 | TIRUR | TIR | NSG-3 | SR | Malappuram | Kerala
-241 | TIRUCHIRAPALLI FORT | TP | NSG-5 | SR | Tiruchirappalli | Tamil Nadu
-242 | PALAKKAD | PGT | NSG-2 | SR | Palakkad | Kerala
-243 | SHORANUR | SRR | NSG-3 | SR | Palakkad | Kerala
-244 | KOTTAYAM | KTYM | NSG-3 | SR | Kottayam | Kerala
-245 | VADAKARA | BDJ | NSG-3 | SR | Kozhikode | Kerala
-246 | THANJAVUR | TJ | NSG-3 | SR | Thanjavur | Tamil Nadu
-247 | NAGAPATTINAM | NGT | NSG-3 | SR | Nagapattinam | Tamil Nadu
-248 | VELANKANNI | VLKN | NSG-5 | SR | Nagapattinam | Tamil Nadu
-249 | NEYYATTINKARA | NYY | NSG-5 | SR | Thiruvananthapuram | Kerala
-250 | KOZHIKODE | CLT | NSG-2 | SR | Kozhikode | Kerala
-251 | POLLACHI | POY | NSG-5 | SR | Coimbatore | Tamil Nadu
-252 | BALLY | BLY | SG-3 | ER | Howrah | West Bengal
-253 | HOWRAH | HWH | NSG-1 | ER | Howrah | West Bengal
-254 | CHALAKKUDI | CKI | NSG-5 | SR | Thrissur | Kerala
-255 | RAMESWARAM | RMM | NSG-3 | SR | Ramanathapuram | Tamil Nadu
-256 | KANNUR | CAN | NSG-2 | SR | Kannur | Kerala
-257 | ANGAMALY | AFK | NSG-4 | SR | Ernakulam | Kerala
-258 | SRIRANGAM | SRGM | NSG-5 | SR | Tiruchirappalli | Tamil Nadu
-259 | BADARPUR | BPB | NSG-5 | NFR | Karimganj | Assam
-260 | DIPHU | DPU | NSG-5 | NFR | Karbi Anglong | Assam
-261 | ATTUR | ATU | NSG-5 | SR | Salem | Tamil Nadu
-262 | SILCHAR | SCL | NSG-4 | NFR | Cachar | Assam
-263 | SARUPATHPAR | SZR | NSG-5 | NFR | Golaghat | Assam
-264 | NEW HAFLONG | NHLG | NSG-4 | NFR | Dima Hasao | Assam
-265 | LUMBDING | LMG | NSG-4 | NFR | Hojai | Assam
-266 | JAGIROAD | JID | NSG-5 | NFR | Marigaon | Assam
-267 | KARIMGANJ | KXJ | NSG-3 | NFR | Karimganj | Assam
-268 | LANKA | LKA | NSG-5 | NFR | Hojai | Assam
-269 | HOJAI | HJI | NSG-5 | NFR | Hojai | Assam
-270 | TALEGAON | TGN | SG-3 | CR | Pune Municipal Corporation | Maharashtra
-271 | KARAD | KRD | NSG-5 | CR | Satara | Maharashtra
-272 | SANGLI | SLI | NSG-4 | CR | Sangli | Maharashtra
-273 | HADAPSAR | HDP | NSG-6 | CR | Pune Municipal Corporation | Maharashtra
-274 | AKURDI | AKRD | SG-3 | CR | Pune Municipal Corporation | Maharashtra
-275 | BARAMATI | BRMT | NSG-5 | CR | Pune Municipal Corporation | Maharashtra
-276 | CHAPARMUKH | CPKK | NSG-5 | NFR | Nagaon | Assam
-277 | KOVILPATTI | CVP | NSG-3 | SR | Thoothukkudi | Tamil Nadu
-278 | ROURKELA | ROU | NSG-3 | SER | SUNDARGARH(EXCEPT MUNICIPAL CORPORATION) | Orissa
-279 | UDHAGAMANDALAM | UAM | NSG-4 | SR | The Nilgiris | Tamil Nadu
-280 | JHARSUGUDA | JSG | NSG-3 | SER | JHARSUGUDA | Orissa
-281 | BARGARH | BRG | NSG-5 | ECOR | BARAGARH | Orissa
-282 | SAMBALPUR | SBP | NSG-3 | ECOR | SAMBALPUR MUNICIPAL CORPORATION | Orissa
-283 | TITILAGARH | TIG | NSG-4 | ECOR | BOLANGIR | Orissa
-284 | THIRUCHENDUR | TCN | NSG-4 | SR | Thoothukkudi | Tamil Nadu
-285 | KUMBAKONAM | KMU | NSG-3 | SR | Thanjavur | Tamil Nadu
-286 | HASSAN | HAS | NSG-4 | CR | Hassan | Karnataka
-287 | CUDDALORE PORT | CUPJ | NSG-5 | SR | Cuddalore | Tamil Nadu
-288 | TENI | TENI | NSG-5 | SR | Theni | Tamil Nadu
-289 | TIRUPPUR | TUP | NSG-3 | SR | Tirupur | Tamil Nadu
-290 | KASARAGOD | KGQ | NSG-3 | SR | Kasaragod | Kerala
-291 | KANHANGAD | KZE | NSG-4 | SR | Kasaragod | Kerala
-292 | TIRUCHIRAPPALLI | TPJ | NSG-2 | SR | Tiruchirappalli | Tamil Nadu
-293 | KARUR | KRR | NSG-4 | SR | Karur | Tamil Nadu
+2 | AYODHYA DHAM | AY | NSG-1 | NR | Ayodhya | Uttar Pradesh
+3 | GAYA | GAYA | NSG-2 | ECR | Gaya | Bihar
+4 | VADODARA | BRC | NSG-2 | WR | Vadodara Municipal Corporation | Gujarat
+5 | AISHBAGH | ASH | NSG-3 | NER | Lucknow | Uttar Pradesh
+6 | VISAKHAPATNAM | VSKP | NSG-1 | ECOR | Visakhapatnam | Andhra Pradesh
+7 | NEW TINSUKIA | NTSK | NSG-3 | NFR | Tinsukia | Assam
+8 | KAMAKHYA | KYQ | NSG-2 | NFR | Kamrup Metropolitan Dist. | Assam
+9 | MAHESANA | MSH | NSG-3 | WR | Mahesana | Gujarat
+10 | SABARMATI | SBT | NSG-5 | WR | Ahmedabad | Gujarat
+11 | AHMADNAGAR | ANG | NSG-3 | CR | Ahmadnagar | Maharashtra
+12 | CHINCHWAD | CCH | SG-3 | CR | Pune | Maharashtra
+13 | DAUND | DD | NSG-3 | CR | Pune | Maharashtra
+14 | KOPARGAON | KPG | NSG-3 | CR | Ahmadnagar | Maharashtra
+15 | SAINAGAR SHIRDI | SNSI | NSG-3 | CR | Ahmadnagar | Maharashtra
+16 | SATARA | STR | NSG-4 | CR | Satara | Maharashtra
+17 | KAYAMKULAM | KYJ | NSG-3 | SR | Alappuzha | Kerala
+18 | MIRAJ | MRJ | NSG-3 | CR | Sangli | Maharashtra
+19 | SHIVAJINAGAR | SVJR | SG-3 | CR | Pune | Maharashtra
+20 | KOLHAPUR | KOP | NSG-3 | CR | Kolhapur | Maharashtra
+21 | PUNE | PUNE | NSG-1 | CR | Pune | Maharashtra
+22 | RAIPUR | R | NSG-2 | SECR | Raipur | Chhattisgarh
+23 | DURG | DURG | NSG-2 | SECR | Durg | Chhattisgarh
+24 | BILASPUR | BSP | NSG-2 | SECR | Bilaspur | Chhattisgarh
+25 | HAJIPUR | HJP | NSG-2 | ECR | Vaishali | Bihar
+26 | CHERTALA | SRTL | NSG-4 | SR | Alappuzha | Kerala
+27 | PUNALUR | PUU | NSG-6 | SR | Kollam | Kerala
+28 | SALEM | SA | NSG-2 | SR | Salem | Tamil Nadu
+29 | KASGANJ | KSJ | NSG-4 | NER | Kasganj | Uttar Pradesh
+30 | VIJAYAWADA | BZA | NSG-1 | ECOR | N T R | Andhra Pradesh
+31 | UDAIPUR CITY | UDZ | NSG-2 | NWR | Udaipur | Rajasthan
+32 | BAREILLY | BRY | NSG-3 | NER | Bareilly | Uttar Pradesh
+33 | FATEHABAD CHANDRAWATIGANJ | FTD | NSG-6 | WR | Indore | Madhya Pradesh
+34 | GAUTAMPURA ROAD | GPX | HG-3 | WR | Indore | Madhya Pradesh
+35 | DAMOH | DMO | NSG-3 | WCR | Damoh | Madhya Pradesh
+36 | RUTHIYAI | RTA | NSG-5 | WCR | Guna | Madhya Pradesh
+37 | AGRA FORT | AF | NSG-3 | NCR | Agra | Uttar Pradesh
+38 | ACHHNERA | AH | NSG-5 | NCR | Agra | Uttar Pradesh
+39 | CHHAYAPURI | CYI | NSG-6 | WR | Vadodara | Gujarat
+40 | GURUVAYUR | GUV | NSG-4 | SR | Thrissur | Kerala
+41 | KOTTARAKARA | KKZ | NSG-6 | SR | Kollam | Kerala
+42 | DHOLPUR | DHO | NSG-4 | NCR | Agra | Uttar Pradesh
+43 | GODHRA | GDA | NSG-4 | WR | GODHRA(PANCHMAHAL) | Gujarat
+44 | RAJA KI MANDI | RKM | NSG-4 | NCR | Agra | Uttar Pradesh
+45 | MATHURA | MTJ | NSG-2 | NCR | Mathura | Uttar Pradesh
+46 | KOSIKALAN | KSV | NSG-4 | NCR | Mathura | Uttar Pradesh
+47 | GUNA | GUNA | NSG-4 | WCR | Guna | Madhya Pradesh
+48 | IDGAH | IDH | NSG-4 | NCR | Agra | Uttar Pradesh
+49 | RANCHI | RNC | NSG-2 | SER | Ranchi | Jharkhand
+50 | KOLKATA | KOAA | NSG-2 | ER | Kolkata | West Bengal
+51 | HATIA | HTE | NSG-3 | SER | Ranchi | Jharkhand
+52 | BOKARO STEEL CITY | BKSC | NSG-3 | SER | Bokaro | Jharkhand
+53 | TATANAGAR | TATA | NSG-2 | SER | Purbi Singhbhum | Jharkhand
+54 | KHARAGPUR | KGP | NSG-2 | SER | Paschim Mednipur | West Bengal
+55 | BERHAMPORE COURT | BPC | NSG-3 | ER | Murshidabad | West Bengal
+56 | MURSHIDABAD | MBB | NSG-5 | ER | Murshidabad | West Bengal
+57 | QUILANDI | QLD | NSG-3 | SR | Kozhikode | Kerala
+58 | FEROK | FK | NSG-5 | SR | Kozhikode | Kerala
+59 | ANGADIPURAM | AAM | NSG-5 | SR | Malappuram | Kerala
+60 | KUTTIPPURAM | KTU | NSG-4 | SR | Malappuram | Kerala
+61 | WADAKKANCHEY | WKI | NSG-5 | SR | Thrissur | Kerala
+62 | BHUJ | BHUJ | NSG-3 | WR | BHUJ(KUTCHH) | Gujarat
+63 | PALANPUR | PNU | NSG-3 | WR | BANASKANTHA | Gujarat
+64 | GANDHIDHAM | GIM | NSG-3 | WR | BHUJ(KUTCHH) | Gujarat
+65 | MORADABAD | MB | NSG-3 | NR | Moradabad | Uttar Pradesh
+66 | TUNDLA | TDL | NSG-3 | NCR | Firozabad | Uttar Pradesh
+67 | SEWAGRAM | SEGM | NSG-4 | WR | Wardha | Maharashtra
+68 | WARDHA | WR | NSG-3 | WR | Wardha | Maharashtra
+69 | BALLARSHAH | BPQ | NSG-3 | CR | Chandrapur | Maharashtra
+70 | CHANDRAPUR | CD | NSG-4 | CR | Chandrapur | Maharashtra
+71 | KHURAI | KYE | NSG-5 | WCR | Sagar | Madhya Pradesh
+72 | MAKRONIA | MKRN | NSG-5 | WCR | Sagar | Madhya Pradesh
+73 | PRAYAGRAJ RAMBAGH | PRRB | NSG-4 | NCR | Prayagraj | Uttar Pradesh
+74 | HARDOI | HRI | NSG-3 | NR | Hardoi | Uttar Pradesh
+75 | GONDIA | GY | NSG-3 | SECR | Gondiya | Maharashtra
+76 | WANKANER | WKR | NSG-5 | WR | Rajkot | Gujarat
+77 | BOTAD | BTD | NSG-4 | WR | Botad | Gujarat
+78 | AMALNER | AN | NSG-5 | WR | Jalgaon | Maharashtra
+79 | DONDAICHA | DDE | NSG-4 | WR | Dhule | Maharashtra
+80 | ORAI | ORAI | NSG-4 | NCR | Jalaun | Uttar Pradesh
+81 | VADNAGAR | VDG | NSG-6 | WR | Mahesana | Gujarat
+82 | PAYYANUR | PAY | NSG-3 | SR | Kannur | Kerala
+83 | PAYANGADI | PAZ | NSG-5 | SR | Kannur | Kerala
+84 | HOSHIARPUR | HSX | NSG-5 | NR | Hoshiarpur | Punjab
+85 | MALDA TOWN | MLDT | NSG-3 | ER | Maldah | West Bengal
+86 | KHALTIPUR | KTJ | NSG-5 | ER | Maldah | West Bengal
+87 | JALANDHAR CITY | JUC | NSG-2 | NR | Jalandhar | Punjab
+88 | ANANDPUR SAHIB | ANSB | NSG-5 | NR | Rupnagar | Punjab
+89 | NAGDA | NAD | NSG-4 | WR | Ujjain | Madhya Pradesh
+90 | UJJAIN | UJN | NSG-2 | WR | Ujjain | Madhya Pradesh
+91 | JAORA | JAO | NSG-5 | WR | Ratlam | Madhya Pradesh
+92 | CHANDIGARH | CDG | NSG-2 | NR | Chandigarh | Chandigarh
+93 | RAJPURA | RPJ | NSG-4 | NR | Patiala | Punjab
+94 | DHURI | DUI | NSG-5 | NR | Sangrur | Punjab
+95 | ARIYALUR | ALU | NSG-5 | SR | Ariyalur | Tamil Nadu
+96 | MAHIM | MM | SG-1 | WR | Greater Mumbai | Maharashtra
+97 | SHEGAON | SEG | NSG-3 | CR | Buldana | Maharashtra
+98 | NASHIK ROAD | NK | NSG-2 | CR | Nashik | Maharashtra
+99 | ANDHERI | ADH | SG-1 | WR | Greater Mumbai | Maharashtra
+100 | MAHALAXMI | MX | SG-2 | WR | Greater Mumbai | Maharashtra
+101 | BORIVALI | BVI | SG-1 | WR | Greater Mumbai | Maharashtra
+102 | MATUNGA ROAD | MRU | SG-2 | WR | Greater Mumbai | Maharashtra
+103 | GRANT ROAD | GTR | SG-2 | WR | Greater Mumbai | Maharashtra
+104 | CHURCHGATE | CCG | SG-1 | WR | Greater Mumbai | Maharashtra
+105 | BHAYANDER | BYR | SG-1 | WR | Mira Bhayander Municipal Corporation (Thane Zone-7) | Maharashtra
+106 | JOGESHWARI | JOS | SG-1 | WR | Greater Mumbai | Maharashtra
+107 | PRABHADEVI | PBHD | SG-2 | WR | Greater Mumbai | Maharashtra
+108 | GOREGAON | GMN | SG-1 | WR | Greater Mumbai | Maharashtra
+109 | DAHISAR | DIC | SG-1 | WR | Greater Mumbai | Maharashtra
+110 | DADAR | DDR | NSG-1 | WR | Greater Mumbai | Maharashtra
+111 | BANDRA TERMINUS | BDTS | NSG-2 | WR | Greater Mumbai | Maharashtra
+112 | NALLASOPARA | NSP | SG-1 | WR | Palghar | Maharashtra
+113 | BANDRA LOCAL | BA | NSG-2 | WR | Greater Mumbai | Maharashtra
+114 | KANDIVALI | KILE | SG-1 | WR | Greater Mumbai | Maharashtra
+115 | MALAD | MDD | SG-1 | WR | Greater Mumbai | Maharashtra
+116 | VASAI ROAD | BSR | SG-1 | WR | Greater Mumbai | Maharashtra
+117 | VIRAR | VR | SG-1 | WR | Palghar | Maharashtra
+118 | MARINE LINE | MEL | SG-2 | WR | Greater Mumbai | Maharashtra
+119 | CHARNI ROAD | CYR | SG-2 | WR | Greater Mumbai | Maharashtra
+120 | SANTACRUZ | STC | SG-1 | WR | Greater Mumbai | Maharashtra
+121 | NAIGAON | NIG | SG-2 | WR | Palghar | Maharashtra
+122 | MUMBAI CENTRAL | MMCT | NSG-1 | WR | Greater Mumbai | Maharashtra
+123 | VILE PARLEY | VLP | SG-1 | WR | Greater Mumbai | Maharashtra
+124 | KHAR ROAD | KHAR | SG-1 | WR | Greater Mumbai | Maharashtra
+125 | LOWER PAREL | PL | SG-2 | WR | Greater Mumbai | Maharashtra
+126 | ROORKEE | RK | NSG-3 | NR | Hardwar | Uttarakhand
+127 | YOG NAGRI RISHIKESH | YNRK | NSG-5 | NR | Dehradun | Uttarakhand
+128 | HARIDWAR | HW | NSG-2 | NR | Hardwar | Uttarakhand
+129 | NEW DELHI | NDLS | NSG-1 | NR | New Delhi | Delhi
+130 | OLD DELHI | DLI | NSG-1 | NR | New Delhi | Delhi
+131 | HAZRAT NIZAMUDDIN | NZM | NSG-1 | NR | New Delhi | Delhi
+132 | ANAND VIHAR TERMINAL | ANVT | NSG-2 | NR | New Delhi | Delhi
+133 | DELHI SHAHDARA | DSA | NSG-3 | NR | New Delhi | Delhi
+134 | DELHI CANTT | DEC | NSG-3 | NR | New Delhi | Delhi
+135 | CHARBAGH  LUCKNOW | LKO | NSG-2 | NR | Lucknow | Uttar Pradesh
+136 | DELHI SARAI ROHILLA | DEE | NSG-2 | NR | New Delhi | Delhi
+137 | OKHLA | OKA | NSG-5 | NR | New Delhi | Delhi
+138 | LALKUAN | LKU | NSG-4 | NER | Nainital | Uttarakhand
+139 | MANINAGAR | MAN | NSG-4 | WR | Ahmedabad | Gujarat
+140 | TALALA | TAV | NSG-6 | WR | Gir Somnath | Gujarat
+141 | UNJHA | UJA | NSG-4 | WR | Mahesana | Gujarat
+142 | KATHGODAM | KGM | NSG-3 | NER | Nainital | Uttarakhand
+143 | NILAMBUR | NIL | NSG-5 | SR | Palakkad | Kerala
+144 | PALAKKAD TOWN | PGTN | NSG-5 | SR | Palakkad | Kerala
+145 | LALITPUR | LAR | NSG-4 | NCR | Lalitpur | Uttar Pradesh
+146 | PATHANKOT CANTT STATION | PTKC | NSG-3 | NR | Pathankot | Punjab
+147 | OTTAPALAM | OTP | NSG-3 | SR | Palakkad | Kerala
+148 | SAWAI MADHOPUR RAILWAY | SWM | NSG-3 | WCR | Sawai Madhopur | Rajasthan
+149 | AJMER | AII | NSG-2 | NWR | Ajmer | Rajasthan
+150 | JAIPUR | JP | NSG-2 | NWR | Jaipur | Rajasthan
+151 | DEORIA | DEOS | NSG-3 | NER | Gorakhpur | Uttar Pradesh
+152 | GORAKHPUR | GKP | NSG-1 | NER | Gorakhpur | Uttar Pradesh
+153 | PRAYAGRAJ | PRYJ | NSG-2 | NCR | Prayagraj | Uttar Pradesh
+154 | TRIPUNITHURA | TRTR | NSG-5 | SR | Ernakulam | Kerala
+155 | BATHINDA | BTI | NSG-3 | NR | Bathinda | Punjab
+156 | PALANI | PLNI | NSG-4 | SR | Dindigul | Tamil Nadu
+157 | THOOTHUKUDI | TN | NSG-3 | SR | Thoothukkudi | Tamil Nadu
+158 | SENGOTTAI | SCT | NSG-5 | SR | Tirunelveli | Tamil Nadu
+159 | TENKASI | TSI | NSG-3 | SR | Tirunelveli | Tamil Nadu
+160 | KURDUWADI | KWV | NSG-4 | CR | Solapur | Maharashtra
+161 | GANGAPUR ROAD | GUR | NSG-3 | CR | Solapur | Maharashtra
+162 | AKKALKOT | AKOR | NSG-5 | CR | Solapur | Maharashtra
+163 | PANDHARPUR | PVR | NSG-4 | CR | Solapur | Maharashtra
+164 | LATUR | LUR | NSG-4 | CR | Solapur | Maharashtra
+165 | DHARASHIV | DRSV | NSG-5 | CR | Dharashiv | Maharashtra
+166 | WADI | WADI | NSG-4 | CR | Kalaburagi | Karnataka
+167 | SOLAPUR | SUR | NSG-2 | CR | Solapur | Maharashtra
+168 | NAGERCOIL | NCJ | NSG-3 | SR | Kanyakumari | Tamil Nadu
+169 | TIRUVALLA | TRVL | NSG-3 | SR | Pathanamthitta | Kerala
+170 | BHAKTI NAGAR | BKNG | NSG-5 | WR | Rajkot | Gujarat
+171 | HAPA | HAPA | NSG-5 | WR | Jamnagar | Gujarat
+172 | NEW ALIPURDUAR | NOQ | NSG-3 | NFR | Alipurduar | West Bengal
+173 | KOKRAJHAR | KOJ | NSG-4 | NFR | Kokrajhar | Assam
+174 | FALAKATA | FLK | NSG-5 | NFR | Alipurduar | West Bengal
+175 | GOLAKGANJ | GKJ | NSG-6 | NFR | Dhubri | Assam
+176 | NEW COOCHBEHAR | NCB | NSG-3 | NFR | Coochbehar | West Bengal
+177 | BINNAGURI | BNV | NSG-5 | NFR | Alipurduar | West Bengal
+178 | DINHATA | DHH | NSG-5 | NFR | Coochbehar | West Bengal
+179 | DHUPGURI | DQG | NSG-4 | NFR | Jalpaiguri | West Bengal
+180 | TRIVANDRUM CENTRAL | TVC | NSG-2 | SR | Thiruvananthapuram | Kerala
+181 | JALPAIGURI ROAD | JPE | NSG-5 | NFR | Jalpaiguri | West Bengal
+182 | NEW MAL JN | NMZ | NSG-5 | NFR | Jalpaiguri | West Bengal
+183 | ALAPPUZHA | ALLP | NSG-3 | SR | Alappuzha | Kerala
+184 | SION | SIN | SG-1 | CR | Navi Mumbai Municipal Corporation (Thane Zone-4) | Maharashtra
+185 | MATUNGA | MTN | SG-2 | CR | Bhiwandi Municipal Corporation (Thane Zone-5) | Maharashtra
+186 | CHINCHPOKLI | CHG | SG-2 | CR | Navi Mumbai Municipal Corporation (Thane Zone-2) | Maharashtra
+187 | DIMAPUR | DMV | NSG-3 | NFR | Dimapur | Nagaland
+188 | BYCULLA | BY | SG-2 | CR | Navi Mumbai Municipal Corporation (Thane Zone-3) | Maharashtra
+189 | MASJID | MSD | SG-2 | CR | Greater Mumbai | Maharashtra
+190 | CHHATRAPATI SHIVAJI MAHARAJ TERMINUS | CSTM | NSG-1 | CR | Greater Mumbai | Maharashtra
+191 | DADAR | DDR | NSG-1 | WR | Greater Mumbai | Maharashtra
+192 | CURREY ROAD | CRD | SG-2 | CR | Greater Mumbai | Maharashtra
+193 | GHATKOPAR STATION | GC | SG-1 | CR | Greater Mumbai | Maharashtra
+194 | VARKALA | VAK | NSG-3 | SR | Thiruvananthapuram | Kerala
+195 | THIRUVANANTHAPURAM PETTAH | TVP | NSG-6 | SR | Thiruvananthapuram | Kerala
+196 | THIRUVANANTHAPURAM NORTH | TVCN | NSG-3 | SR | Thiruvananthapuram | Kerala
+197 | PAREL | PR | SG-3 | CR | Kalyan Tahashil (Thane Zone-8) | Maharashtra
+198 | BHANDUP STATION | BND | SG-1 | CR | Greater Mumbai | Maharashtra
+199 | VIKHROLI STATION | VK | SG-1 | CR | Greater Mumbai | Maharashtra
+200 | VIDYAVIHAR STATION | VVH | SG-2 | CR | Thane Municipal Corporation (Thane Zone-1) | Maharashtra
+201 | ERNAKULAM TOWN | ERN | NSG-2 | SR | Ernakulam | Kerala
+202 | AMBALAPUZHA | AMPA | NSG-5 | SR | Alappuzha | Kerala
+203 | MANGALORE CENTRAL | MAQ | NSG-2 | SR | Dakshina Kannada | Karnataka
+204 | MANGALORE | MAJN | NSG-3 | SR | Dakshina Kannada | Karnataka
+205 | ERODE | ETW | NSG-2 | SR | Erode | Tamil Nadu
+206 | MULUND STATION | MLND | SG-1 | CR | Navi Mumbai Municipal Corporation (Thane Zone-3) | Maharashtra
+207 | KALVA STATION | KLVA | SG-2 | CR | Navi Mumbai Municipal Corporation (Thane Zone-3) | Maharashtra
+208 | THANE | TNA | NSG-1 | CR | Navi Mumbai Municipal Corporation (Thane Zone-4) | Maharashtra
+209 | MAVELIKARA | MVLK | NSG-5 | SR | Alappuzha | Kerala
+210 | PARASSALA | PASA | NSG-5 | SR | Thiruvananthapuram | Kerala
+211 | KOLLAM | QLN | NSG-2 | SR | Kollam | Kerala
+212 | CHANGANACHERI | CGY | NSG-4 | SR | Kottayam | Kerala
+213 | ALUVA | AWY | NSG-3 | SR | Ernakulam | Kerala
+214 | THRISSUR | TCR | NSG-2 | SR | Thrissur | Kerala
+215 | ERNAKULAM | ERS | NSG-2 | SR | Ernakulam | Kerala
+216 | KARUNAGAPPALLY | KPY | NSG-4 | SR | Kollam | Kerala
+217 | CHENGANNUR | CNGR | NSG-3 | SR | Alappuzha | Kerala
+218 | VILLIVAKKAM | VLK | SG-3 | SR | Thiruvallur | Tamil Nadu
+219 | SANDHURST ROAD | SNRD | SG-2 | CR | Greater Mumbai | Maharashtra
+220 | KURLA | CLA | SG-1 | CR | Greater Mumbai | Maharashtra
+221 | KANJURMARG | KJRD | SG-2 | CR | Greater Mumbai | Maharashtra
+222 | ANAND | ANND | NSG-3 | WR | Anand | Gujarat
+223 | PURATCHI THALAIVAR DR MG RAMACHANDRAN CENTRAL | MAS | NSG-1 | SR | Chennai | Tamil Nadu
+224 | VANIYAMBADI | VN | NSG-5 | SR | Vellore | Tamil Nadu
+225 | RAJAPALAYAM | RJPM | NSG-4 | SR | Virudhunagar | Tamil Nadu
+226 | PARAPANANGADI | PGI | NSG-5 | SR | Malappuram | Kerala
+227 | MOORE MARKET COMPLEX-CHENNAI | MASS | SG-2 | SR | Chennai | Tamil Nadu
+228 | CHENNAI BEACH | MSB | NSG-2 | SR | Chennai | Tamil Nadu
+229 | TIRUR | TIR | NSG-3 | SR | Malappuram | Kerala
+230 | TIRUCHIRAPALLI FORT | TP | NSG-5 | SR | Tiruchirappalli | Tamil Nadu
+231 | PALAKKAD | PGT | NSG-2 | SR | Palakkad | Kerala
+232 | SHORANUR | SRR | NSG-3 | SR | Palakkad | Kerala
+233 | KOTTAYAM | KTYM | NSG-3 | SR | Kottayam | Kerala
+234 | VADAKARA | BDJ | NSG-3 | SR | Kozhikode | Kerala
+235 | THANJAVUR | TJ | NSG-3 | SR | Thanjavur | Tamil Nadu
+236 | NAGAPATTINAM | NGT | NSG-3 | SR | Nagapattinam | Tamil Nadu
+237 | VELANKANNI | VLKN | NSG-5 | SR | Nagapattinam | Tamil Nadu
+238 | NEYYATTINKARA | NYY | NSG-5 | SR | Thiruvananthapuram | Kerala
+239 | KOZHIKODE | CLT | NSG-2 | SR | Kozhikode | Kerala
+240 | POLLACHI | POY | NSG-5 | SR | Coimbatore | Tamil Nadu
+241 | BALLY | BLY | SG-3 | ER | Howrah | West Bengal
+242 | HOWRAH | HWH | NSG-1 | ER | Howrah | West Bengal
+243 | CHALAKKUDI | CKI | NSG-5 | SR | Thrissur | Kerala
+244 | RAMESWARAM | RMM | NSG-3 | SR | Ramanathapuram | Tamil Nadu
+245 | KANNUR | CAN | NSG-2 | SR | Kannur | Kerala
+246 | ANGAMALY | AFK | NSG-4 | SR | Ernakulam | Kerala
+247 | SRIRANGAM | SRGM | NSG-5 | SR | Tiruchirappalli | Tamil Nadu
+248 | BADARPUR | BPB | NSG-5 | NFR | Karimganj | Assam
+249 | DIPHU | DPU | NSG-5 | NFR | Karbi Anglong | Assam
+250 | ATTUR | ATU | NSG-5 | SR | Salem | Tamil Nadu
+251 | SILCHAR | SCL | NSG-4 | NFR | Cachar | Assam
+252 | SARUPATHPAR | SZR | NSG-5 | NFR | Golaghat | Assam
+253 | NEW HAFLONG | NHLG | NSG-4 | NFR | Dima Hasao | Assam
+254 | LUMBDING | LMG | NSG-4 | NFR | Hojai | Assam
+255 | JAGIROAD | JID | NSG-5 | NFR | Marigaon | Assam
+256 | KARIMGANJ | KXJ | NSG-3 | NFR | Karimganj | Assam
+257 | LANKA | LKA | NSG-5 | NFR | Hojai | Assam
+258 | HOJAI | HJI | NSG-5 | NFR | Hojai | Assam
+259 | TALEGAON | TGN | SG-3 | CR | Pune Municipal Corporation | Maharashtra
+260 | KARAD | KRD | NSG-5 | CR | Satara | Maharashtra
+261 | SANGLI | SLI | NSG-4 | CR | Sangli | Maharashtra
+262 | HADAPSAR | HDP | NSG-6 | CR | Pune Municipal Corporation | Maharashtra
+263 | AKURDI | AKRD | SG-3 | CR | Pune Municipal Corporation | Maharashtra
+264 | BARAMATI | BRMT | NSG-5 | CR | Pune Municipal Corporation | Maharashtra
+265 | CHAPARMUKH | CPKK | NSG-5 | NFR | Nagaon | Assam
+266 | KOVILPATTI | CVP | NSG-3 | SR | Thoothukkudi | Tamil Nadu
+267 | ROURKELA | ROU | NSG-3 | SER | SUNDARGARH(EXCEPT MUNICIPAL CORPORATION) | Orissa
+268 | UDHAGAMANDALAM | UAM | NSG-4 | SR | The Nilgiris | Tamil Nadu
+269 | JHARSUGUDA | JSG | NSG-3 | SER | JHARSUGUDA | Orissa
+270 | BARGARH | BRG | NSG-5 | ECOR | BARAGARH | Orissa
+271 | SAMBALPUR | SBP | NSG-3 | ECOR | SAMBALPUR MUNICIPAL CORPORATION | Orissa
+272 | TITILAGARH | TIG | NSG-4 | ECOR | BOLANGIR | Orissa
+273 | THIRUCHENDUR | TCN | NSG-4 | SR | Thoothukkudi | Tamil Nadu
+274 | KUMBAKONAM | KMU | NSG-3 | SR | Thanjavur | Tamil Nadu
+275 | HASSAN | HAS | NSG-4 | CR | Hassan | Karnataka
+276 | CUDDALORE PORT | CUPJ | NSG-5 | SR | Cuddalore | Tamil Nadu
+277 | TENI | TENI | NSG-5 | SR | Theni | Tamil Nadu
+278 | TIRUPPUR | TUP | NSG-3 | SR | Tirupur | Tamil Nadu
+279 | KASARAGOD | KGQ | NSG-3 | SR | Kasaragod | Kerala
+280 | KANHANGAD | KZE | NSG-4 | SR | Kasaragod | Kerala
+281 | TIRUCHIRAPPALLI | TPJ | NSG-2 | SR | Tiruchirappalli | Tamil Nadu
+282 | KARUR | KRR | NSG-4 | SR | Karur | Tamil Nadu
