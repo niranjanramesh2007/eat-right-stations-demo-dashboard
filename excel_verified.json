@@ -4,7 +4,7 @@
     "name": "THALASSERY",
     "code": "TLY",
     "category": "NSG-3",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kannur",
     "state": "Kerala",
@@ -13,322 +13,10 @@
   },
   {
     "sno": 2,
-    "name": "AYODHYA DHAM",
-    "code": "AY",
-    "category": "NSG-1",
-    "division": "Lucknow",
-    "zone": "NR",
-    "district": "Ayodhya",
-    "state": "Uttar Pradesh",
-    "awarded_date": "2024-09-09",
-    "expiry_date": "2026-09-09"
-  },
-  {
-    "sno": 3,
-    "name": "GAYA",
-    "code": "GAYA",
-    "category": "NSG-2",
-    "division": "Deen Dayal Upadhyaya",
-    "zone": "ECR",
-    "district": "Gaya",
-    "state": "Bihar",
-    "awarded_date": "2024-09-12",
-    "expiry_date": "2026-09-12"
-  },
-  {
-    "sno": 4,
-    "name": "VADODARA",
-    "code": "BRC",
-    "category": "NSG-2",
-    "division": "VADODARA",
-    "zone": "WR",
-    "district": "Vadodara Municipal Corporation",
-    "state": "Gujarat",
-    "awarded_date": "2024-08-28",
-    "expiry_date": "2026-08-28"
-  },
-  {
-    "sno": 5,
-    "name": "AISHBAGH",
-    "code": "ASH",
-    "category": "NSG-3",
-    "division": "Lucknow",
-    "zone": "NER",
-    "district": "Lucknow",
-    "state": "Uttar Pradesh",
-    "awarded_date": "2024-08-28",
-    "expiry_date": "2026-08-28"
-  },
-  {
-    "sno": 6,
-    "name": "VISAKHAPATNAM",
-    "code": "VSKP",
-    "category": "NSG-1",
-    "division": "WALTAIR",
-    "zone": "ECOR",
-    "district": "Visakhapatnam",
-    "state": "Andhra Pradesh",
-    "awarded_date": "2024-09-12",
-    "expiry_date": "2026-09-12"
-  },
-  {
-    "sno": 7,
-    "name": "NEW TINSUKIA",
-    "code": "NTSK",
-    "category": "NSG-3",
-    "division": "TINSUKIA",
-    "zone": "NFR",
-    "district": "Tinsukia",
-    "state": "Assam",
-    "awarded_date": "2024-09-12",
-    "expiry_date": "2026-09-12"
-  },
-  {
-    "sno": 8,
-    "name": "KAMAKHYA",
-    "code": "KYQ",
-    "category": "NSG-2",
-    "division": "LUMDING",
-    "zone": "NFR",
-    "district": "Kamrup Metropolitan Dist.",
-    "state": "Assam",
-    "awarded_date": "2024-09-12",
-    "expiry_date": "2026-09-12"
-  },
-  {
-    "sno": 9,
-    "name": "MAHESANA",
-    "code": "MSH",
-    "category": "NSG-3",
-    "division": "AHMEDABAD",
-    "zone": "WR",
-    "district": "Mahesana",
-    "state": "Gujarat",
-    "awarded_date": "2024-11-01",
-    "expiry_date": "2026-11-01"
-  },
-  {
-    "sno": 10,
-    "name": "SABARMATI",
-    "code": "SBT",
-    "category": "NSG-5",
-    "division": "AHMEDABAD",
-    "zone": "WR",
-    "district": "Ahmedabad",
-    "state": "Gujarat",
-    "awarded_date": "2024-11-01",
-    "expiry_date": "2026-11-01"
-  },
-  {
-    "sno": 11,
-    "name": "AHMADNAGAR",
-    "code": "ANG",
-    "category": "NSG-3",
-    "division": "Solapur",
-    "zone": "CR",
-    "district": "Ahmadnagar",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-01",
-    "expiry_date": "2026-11-01"
-  },
-  {
-    "sno": 12,
-    "name": "CHINCHWAD",
-    "code": "CCH",
-    "category": "SG-3",
-    "division": "PUNE",
-    "zone": "CR",
-    "district": "Pune",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-01",
-    "expiry_date": "2026-11-01"
-  },
-  {
-    "sno": 13,
-    "name": "DAUND",
-    "code": "DD",
-    "category": "NSG-3",
-    "division": "Solapur",
-    "zone": "CR",
-    "district": "Pune",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 14,
-    "name": "KOPARGAON",
-    "code": "KPG",
-    "category": "NSG-3",
-    "division": "Solapur",
-    "zone": "CR",
-    "district": "Ahmadnagar",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-01",
-    "expiry_date": "2026-11-01"
-  },
-  {
-    "sno": 15,
-    "name": "SAINAGAR SHIRDI",
-    "code": "SNSI",
-    "category": "NSG-3",
-    "division": "Solapur",
-    "zone": "CR",
-    "district": "Ahmadnagar",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-01",
-    "expiry_date": "2026-11-01"
-  },
-  {
-    "sno": 16,
-    "name": "SATARA",
-    "code": "STR",
-    "category": "NSG-4",
-    "division": "Pune",
-    "zone": "CR",
-    "district": "Satara",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 17,
-    "name": "KAYAMKULAM",
-    "code": "KYJ",
-    "category": "NSG-3",
-    "division": "THIRUVANANTHAPURAM",
-    "zone": "SR",
-    "district": "Alappuzha",
-    "state": "Kerala",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 18,
-    "name": "MIRAJ",
-    "code": "MRJ",
-    "category": "NSG-3",
-    "division": "Pune",
-    "zone": "CR",
-    "district": "Sangli",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 19,
-    "name": "SHIVAJINAGAR",
-    "code": "SVJR",
-    "category": "SG-3",
-    "division": "Pune",
-    "zone": "CR",
-    "district": "Pune",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 20,
-    "name": "KOLHAPUR",
-    "code": "KOP",
-    "category": "NSG-3",
-    "division": "Pune",
-    "zone": "CR",
-    "district": "Kolhapur",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 21,
-    "name": "PUNE",
-    "code": "PUNE",
-    "category": "NSG-1",
-    "division": "Pune",
-    "zone": "CR",
-    "district": "Pune",
-    "state": "Maharashtra",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 22,
-    "name": "RAIPUR",
-    "code": "R",
-    "category": "NSG-2",
-    "division": "Raipur",
-    "zone": "SECR",
-    "district": "Raipur",
-    "state": "Chhattisgarh",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 23,
-    "name": "DURG",
-    "code": "DURG",
-    "category": "NSG-2",
-    "division": "Raipur",
-    "zone": "SECR",
-    "district": "Durg",
-    "state": "Chhattisgarh",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 24,
-    "name": "BILASPUR",
-    "code": "BSP",
-    "category": "NSG-2",
-    "division": "Bilaspur",
-    "zone": "SECR",
-    "district": "Bilaspur",
-    "state": "Chhattisgarh",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 25,
-    "name": "HAJIPUR",
-    "code": "HJP",
-    "category": "NSG-2",
-    "division": "Sonpur",
-    "zone": "ECR",
-    "district": "Vaishali",
-    "state": "Bihar",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 26,
-    "name": "CHERTALA",
-    "code": "SRTL",
-    "category": "NSG-4",
-    "division": "THIRUVANANTHAPURAM",
-    "zone": "SR",
-    "district": "Alappuzha",
-    "state": "Kerala",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 27,
-    "name": "PUNALUR",
-    "code": "PUU",
-    "category": "NSG-6",
-    "division": "Madurai",
-    "zone": "SR",
-    "district": "Kollam",
-    "state": "Kerala",
-    "awarded_date": "2024-11-08",
-    "expiry_date": "2026-11-08"
-  },
-  {
-    "sno": 28,
     "name": "SALEM",
     "code": "SA",
     "category": "NSG-2",
-    "division": "SALEM",
+    "division": "Salem",
     "zone": "SR",
     "district": "Salem",
     "state": "Tamil Nadu",
@@ -336,7 +24,7 @@
     "expiry_date": "2026-12-23"
   },
   {
-    "sno": 29,
+    "sno": 3,
     "name": "KASGANJ",
     "code": "KSJ",
     "category": "NSG-4",
@@ -348,11 +36,11 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 30,
+    "sno": 4,
     "name": "VIJAYAWADA",
     "code": "BZA",
     "category": "NSG-1",
-    "division": "VIJAYAWADA",
+    "division": "Vijayawada",
     "zone": "ECOR",
     "district": "N T R",
     "state": "Andhra Pradesh",
@@ -360,7 +48,7 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 31,
+    "sno": 5,
     "name": "UDAIPUR CITY",
     "code": "UDZ",
     "category": "NSG-2",
@@ -372,7 +60,7 @@
     "expiry_date": "2027-07-02"
   },
   {
-    "sno": 32,
+    "sno": 6,
     "name": "BAREILLY",
     "code": "BRY",
     "category": "NSG-3",
@@ -384,7 +72,7 @@
     "expiry_date": "2026-12-23"
   },
   {
-    "sno": 33,
+    "sno": 7,
     "name": "FATEHABAD CHANDRAWATIGANJ",
     "code": "FTD",
     "category": "NSG-6",
@@ -396,7 +84,7 @@
     "expiry_date": "2027-01-30"
   },
   {
-    "sno": 34,
+    "sno": 8,
     "name": "GAUTAMPURA ROAD",
     "code": "GPX",
     "category": "HG-3",
@@ -408,7 +96,7 @@
     "expiry_date": "2027-01-30"
   },
   {
-    "sno": 35,
+    "sno": 9,
     "name": "DAMOH",
     "code": "DMO",
     "category": "NSG-3",
@@ -420,7 +108,7 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 36,
+    "sno": 10,
     "name": "RUTHIYAI",
     "code": "RTA",
     "category": "NSG-5",
@@ -432,7 +120,7 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 37,
+    "sno": 11,
     "name": "AGRA FORT",
     "code": "AF",
     "category": "NSG-3",
@@ -444,7 +132,7 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 38,
+    "sno": 12,
     "name": "ACHHNERA",
     "code": "AH",
     "category": "NSG-5",
@@ -456,11 +144,11 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 39,
+    "sno": 13,
     "name": "CHHAYAPURI",
     "code": "CYI",
     "category": "NSG-6",
-    "division": "VADODARA",
+    "division": "Vadodara",
     "zone": "WR",
     "district": "Vadodara",
     "state": "Gujarat",
@@ -468,11 +156,11 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 40,
+    "sno": 14,
     "name": "GURUVAYUR",
     "code": "GUV",
     "category": "NSG-4",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thrissur",
     "state": "Kerala",
@@ -480,7 +168,7 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 41,
+    "sno": 15,
     "name": "KOTTARAKARA",
     "code": "KKZ",
     "category": "NSG-6",
@@ -492,7 +180,7 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 42,
+    "sno": 16,
     "name": "DHOLPUR",
     "code": "DHO",
     "category": "NSG-4",
@@ -504,11 +192,11 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 43,
+    "sno": 17,
     "name": "GODHRA",
     "code": "GDA",
     "category": "NSG-4",
-    "division": "VADODARA",
+    "division": "Vadodara",
     "zone": "WR",
     "district": "GODHRA(PANCHMAHAL)",
     "state": "Gujarat",
@@ -516,7 +204,7 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 44,
+    "sno": 18,
     "name": "RAJA KI MANDI",
     "code": "RKM",
     "category": "NSG-4",
@@ -528,7 +216,7 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 45,
+    "sno": 19,
     "name": "MATHURA",
     "code": "MTJ",
     "category": "NSG-2",
@@ -540,7 +228,7 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 46,
+    "sno": 20,
     "name": "KOSIKALAN",
     "code": "KSV",
     "category": "NSG-4",
@@ -552,7 +240,7 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 47,
+    "sno": 21,
     "name": "GUNA",
     "code": "GUNA",
     "category": "NSG-4",
@@ -564,7 +252,7 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 48,
+    "sno": 22,
     "name": "IDGAH",
     "code": "IDH",
     "category": "NSG-4",
@@ -576,7 +264,7 @@
     "expiry_date": "2027-03-12"
   },
   {
-    "sno": 49,
+    "sno": 23,
     "name": "RANCHI",
     "code": "RNC",
     "category": "NSG-2",
@@ -588,7 +276,7 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 50,
+    "sno": 24,
     "name": "KOLKATA",
     "code": "KOAA",
     "category": "NSG-2",
@@ -600,7 +288,7 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 51,
+    "sno": 25,
     "name": "HATIA",
     "code": "HTE",
     "category": "NSG-3",
@@ -612,7 +300,7 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 52,
+    "sno": 26,
     "name": "BOKARO STEEL CITY",
     "code": "BKSC",
     "category": "NSG-3",
@@ -624,7 +312,7 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 53,
+    "sno": 27,
     "name": "TATANAGAR",
     "code": "TATA",
     "category": "NSG-2",
@@ -636,11 +324,11 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 54,
+    "sno": 28,
     "name": "KHARAGPUR",
     "code": "KGP",
     "category": "NSG-2",
-    "division": "KHARAGPUR",
+    "division": "Kharagpur",
     "zone": "SER",
     "district": "Paschim Mednipur",
     "state": "West Bengal",
@@ -648,7 +336,7 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 55,
+    "sno": 29,
     "name": "BERHAMPORE COURT",
     "code": "BPC",
     "category": "NSG-3",
@@ -660,7 +348,7 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 56,
+    "sno": 30,
     "name": "MURSHIDABAD",
     "code": "MBB",
     "category": "NSG-5",
@@ -672,11 +360,11 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 57,
+    "sno": 31,
     "name": "QUILANDI",
     "code": "QLD",
     "category": "NSG-3",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kozhikode",
     "state": "Kerala",
@@ -684,11 +372,11 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 58,
+    "sno": 32,
     "name": "FEROK",
     "code": "FK",
     "category": "NSG-5",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kozhikode",
     "state": "Kerala",
@@ -696,11 +384,11 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 59,
+    "sno": 33,
     "name": "ANGADIPURAM",
     "code": "AAM",
     "category": "NSG-5",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Malappuram",
     "state": "Kerala",
@@ -708,11 +396,11 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 60,
+    "sno": 34,
     "name": "KUTTIPPURAM",
     "code": "KTU",
     "category": "NSG-4",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Malappuram",
     "state": "Kerala",
@@ -720,11 +408,11 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 61,
+    "sno": 35,
     "name": "WADAKKANCHEY",
     "code": "WKI",
     "category": "NSG-5",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thrissur",
     "state": "Kerala",
@@ -732,11 +420,11 @@
     "expiry_date": "2027-01-24"
   },
   {
-    "sno": 62,
+    "sno": 36,
     "name": "BHUJ",
     "code": "BHUJ",
     "category": "NSG-3",
-    "division": "AHMEDABAD",
+    "division": "Ahmedabad",
     "zone": "WR",
     "district": "BHUJ(KUTCHH)",
     "state": "Gujarat",
@@ -744,11 +432,11 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 63,
+    "sno": 37,
     "name": "PALANPUR",
     "code": "PNU",
     "category": "NSG-3",
-    "division": "AHMEDABAD",
+    "division": "Ahmedabad",
     "zone": "WR",
     "district": "BANASKANTHA",
     "state": "Gujarat",
@@ -756,11 +444,11 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 64,
+    "sno": 38,
     "name": "GANDHIDHAM",
     "code": "GIM",
     "category": "NSG-3",
-    "division": "AHMEDABAD",
+    "division": "Ahmedabad",
     "zone": "WR",
     "district": "BHUJ(KUTCHH)",
     "state": "Gujarat",
@@ -768,7 +456,7 @@
     "expiry_date": "2027-01-31"
   },
   {
-    "sno": 65,
+    "sno": 39,
     "name": "MORADABAD",
     "code": "MB",
     "category": "NSG-3",
@@ -780,7 +468,7 @@
     "expiry_date": "2027-02-20"
   },
   {
-    "sno": 66,
+    "sno": 40,
     "name": "TUNDLA",
     "code": "TDL",
     "category": "NSG-3",
@@ -792,7 +480,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 67,
+    "sno": 41,
     "name": "SEWAGRAM",
     "code": "SEGM",
     "category": "NSG-4",
@@ -804,7 +492,7 @@
     "expiry_date": "2027-02-20"
   },
   {
-    "sno": 68,
+    "sno": 42,
     "name": "WARDHA",
     "code": "WR",
     "category": "NSG-3",
@@ -816,7 +504,7 @@
     "expiry_date": "2027-02-20"
   },
   {
-    "sno": 69,
+    "sno": 43,
     "name": "BALLARSHAH",
     "code": "BPQ",
     "category": "NSG-3",
@@ -828,7 +516,7 @@
     "expiry_date": "2027-02-20"
   },
   {
-    "sno": 70,
+    "sno": 44,
     "name": "CHANDRAPUR",
     "code": "CD",
     "category": "NSG-4",
@@ -840,7 +528,7 @@
     "expiry_date": "2027-02-20"
   },
   {
-    "sno": 71,
+    "sno": 45,
     "name": "KHURAI",
     "code": "KYE",
     "category": "NSG-5",
@@ -852,7 +540,7 @@
     "expiry_date": "2027-02-20"
   },
   {
-    "sno": 72,
+    "sno": 46,
     "name": "MAKRONIA",
     "code": "MKRN",
     "category": "NSG-5",
@@ -864,7 +552,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 73,
+    "sno": 47,
     "name": "PRAYAGRAJ RAMBAGH",
     "code": "PRRB",
     "category": "NSG-4",
@@ -876,7 +564,7 @@
     "expiry_date": "2027-02-20"
   },
   {
-    "sno": 74,
+    "sno": 48,
     "name": "HARDOI",
     "code": "HRI",
     "category": "NSG-3",
@@ -888,7 +576,7 @@
     "expiry_date": "2027-02-20"
   },
   {
-    "sno": 75,
+    "sno": 49,
     "name": "GONDIA",
     "code": "GY",
     "category": "NSG-3",
@@ -900,11 +588,11 @@
     "expiry_date": "2027-03-12"
   },
   {
-    "sno": 76,
+    "sno": 50,
     "name": "WANKANER",
     "code": "WKR",
     "category": "NSG-5",
-    "division": "RAJKOT",
+    "division": "Rajkot",
     "zone": "WR",
     "district": "Rajkot",
     "state": "Gujarat",
@@ -912,11 +600,11 @@
     "expiry_date": "2027-03-12"
   },
   {
-    "sno": 77,
+    "sno": 51,
     "name": "BOTAD",
     "code": "BTD",
     "category": "NSG-4",
-    "division": "BHAVNAGAR",
+    "division": "Bhavnagar",
     "zone": "WR",
     "district": "Botad",
     "state": "Gujarat",
@@ -924,11 +612,11 @@
     "expiry_date": "2027-03-12"
   },
   {
-    "sno": 78,
+    "sno": 52,
     "name": "AMALNER",
     "code": "AN",
     "category": "NSG-5",
-    "division": "MUMBAI CENTRAL",
+    "division": "Mumbai Central",
     "zone": "WR",
     "district": "Jalgaon",
     "state": "Maharashtra",
@@ -936,11 +624,11 @@
     "expiry_date": "2027-03-12"
   },
   {
-    "sno": 79,
+    "sno": 53,
     "name": "DONDAICHA",
     "code": "DDE",
     "category": "NSG-4",
-    "division": "MUMBAI CENTRAL",
+    "division": "Mumbai Central",
     "zone": "WR",
     "district": "Dhule",
     "state": "Maharashtra",
@@ -948,7 +636,7 @@
     "expiry_date": "2027-03-12"
   },
   {
-    "sno": 80,
+    "sno": 54,
     "name": "ORAI",
     "code": "ORAI",
     "category": "NSG-4",
@@ -960,11 +648,11 @@
     "expiry_date": "2027-04-24"
   },
   {
-    "sno": 81,
+    "sno": 55,
     "name": "VADNAGAR",
     "code": "VDG",
     "category": "NSG-6",
-    "division": "AHMEDABAD",
+    "division": "Ahmedabad",
     "zone": "WR",
     "district": "Mahesana",
     "state": "Gujarat",
@@ -972,11 +660,11 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 82,
+    "sno": 56,
     "name": "PAYYANUR",
     "code": "PAY",
     "category": "NSG-3",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kannur",
     "state": "Kerala",
@@ -984,11 +672,11 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 83,
+    "sno": 57,
     "name": "PAYANGADI",
     "code": "PAZ",
     "category": "NSG-5",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kannur",
     "state": "Kerala",
@@ -996,7 +684,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 84,
+    "sno": 58,
     "name": "HOSHIARPUR",
     "code": "HSX",
     "category": "NSG-5",
@@ -1008,7 +696,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 85,
+    "sno": 59,
     "name": "MALDA TOWN",
     "code": "MLDT",
     "category": "NSG-3",
@@ -1020,7 +708,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 86,
+    "sno": 60,
     "name": "KHALTIPUR",
     "code": "KTJ",
     "category": "NSG-5",
@@ -1032,7 +720,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 87,
+    "sno": 61,
     "name": "JALANDHAR CITY",
     "code": "JUC",
     "category": "NSG-2",
@@ -1044,11 +732,11 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 88,
+    "sno": 62,
     "name": "ANANDPUR SAHIB",
     "code": "ANSB",
     "category": "NSG-5",
-    "division": "AMBALA",
+    "division": "Ambala",
     "zone": "NR",
     "district": "Rupnagar",
     "state": "Punjab",
@@ -1056,7 +744,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 89,
+    "sno": 63,
     "name": "NAGDA",
     "code": "NAD",
     "category": "NSG-4",
@@ -1068,7 +756,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 90,
+    "sno": 64,
     "name": "UJJAIN",
     "code": "UJN",
     "category": "NSG-2",
@@ -1080,7 +768,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 91,
+    "sno": 65,
     "name": "JAORA",
     "code": "JAO",
     "category": "NSG-5",
@@ -1092,7 +780,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 92,
+    "sno": 66,
     "name": "CHANDIGARH",
     "code": "CDG",
     "category": "NSG-2",
@@ -1104,11 +792,11 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 93,
+    "sno": 67,
     "name": "RAJPURA",
     "code": "RPJ",
     "category": "NSG-4",
-    "division": "AMBALA",
+    "division": "Ambala",
     "zone": "NR",
     "district": "Patiala",
     "state": "Punjab",
@@ -1116,11 +804,11 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 94,
+    "sno": 68,
     "name": "DHURI",
     "code": "DUI",
     "category": "NSG-5",
-    "division": "AMBALA",
+    "division": "Ambala",
     "zone": "NR",
     "district": "Sangrur",
     "state": "Punjab",
@@ -1128,11 +816,11 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 95,
+    "sno": 69,
     "name": "ARIYALUR",
     "code": "ALU",
     "category": "NSG-5",
-    "division": "TIRUCHIRAPALLI",
+    "division": "Tiruchirapalli",
     "zone": "SR",
     "district": "Ariyalur",
     "state": "Tamil Nadu",
@@ -1140,11 +828,11 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 96,
+    "sno": 70,
     "name": "MAHIM",
     "code": "MM",
     "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
+    "division": "Mumbai Central",
     "zone": "WR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -1152,7 +840,7 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 97,
+    "sno": 71,
     "name": "SHEGAON",
     "code": "SEG",
     "category": "NSG-3",
@@ -1164,7 +852,7 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 98,
+    "sno": 72,
     "name": "NASHIK ROAD",
     "code": "NK",
     "category": "NSG-2",
@@ -1176,11 +864,323 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 99,
+    "sno": 73,
     "name": "ANDHERI",
     "code": "ADH",
     "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 74,
+    "name": "MAHALAXMI",
+    "code": "MX",
+    "category": "SG-2",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 75,
+    "name": "BORIVALI",
+    "code": "BVI",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 76,
+    "name": "MATUNGA ROAD",
+    "code": "MRU",
+    "category": "SG-2",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 77,
+    "name": "GRANT ROAD",
+    "code": "GTR",
+    "category": "SG-2",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 78,
+    "name": "CHURCHGATE",
+    "code": "CCG",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 79,
+    "name": "BHAYANDER",
+    "code": "BYR",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Mira Bhayander Municipal Corporation (Thane Zone-7)",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 80,
+    "name": "JOGESHWARI",
+    "code": "JOS",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 81,
+    "name": "PRABHADEVI",
+    "code": "PBHD",
+    "category": "SG-2",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 82,
+    "name": "GOREGAON",
+    "code": "GMN",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 83,
+    "name": "DAHISAR",
+    "code": "DIC",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 84,
+    "name": "DADAR",
+    "code": "DDR",
+    "category": "NSG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 85,
+    "name": "BANDRA TERMINUS",
+    "code": "BDTS",
+    "category": "NSG-2",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 86,
+    "name": "NALLASOPARA",
+    "code": "NSP",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Palghar",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 87,
+    "name": "BANDRA LOCAL",
+    "code": "BA",
+    "category": "NSG-2",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 88,
+    "name": "KANDIVALI",
+    "code": "KILE",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 89,
+    "name": "MALAD",
+    "code": "MDD",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 90,
+    "name": "VASAI ROAD",
+    "code": "BSR",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 91,
+    "name": "VIRAR",
+    "code": "VR",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Palghar",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 92,
+    "name": "MARINE LINE",
+    "code": "MEL",
+    "category": "SG-2",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 93,
+    "name": "CHARNI ROAD",
+    "code": "CYR",
+    "category": "SG-2",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 94,
+    "name": "SANTACRUZ",
+    "code": "STC",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 95,
+    "name": "NAIGAON",
+    "code": "NIG",
+    "category": "SG-2",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Palghar",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 96,
+    "name": "MUMBAI CENTRAL",
+    "code": "MMCT",
+    "category": "NSG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-04-23",
+    "expiry_date": "2027-04-23"
+  },
+  {
+    "sno": 97,
+    "name": "VILE PARLEY",
+    "code": "VLP",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 98,
+    "name": "KHAR ROAD",
+    "code": "KHAR",
+    "category": "SG-1",
+    "division": "Mumbai Central",
+    "zone": "WR",
+    "district": "Greater Mumbai",
+    "state": "Maharashtra",
+    "awarded_date": "2025-05-06",
+    "expiry_date": "2027-05-06"
+  },
+  {
+    "sno": 99,
+    "name": "LOWER PAREL",
+    "code": "PL",
+    "category": "SG-2",
+    "division": "Mumbai Central",
     "zone": "WR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -1189,318 +1189,6 @@
   },
   {
     "sno": 100,
-    "name": "MAHALAXMI",
-    "code": "MX",
-    "category": "SG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 101,
-    "name": "BORIVALI",
-    "code": "BVI",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 102,
-    "name": "MATUNGA ROAD",
-    "code": "MRU",
-    "category": "SG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 103,
-    "name": "GRANT ROAD",
-    "code": "GTR",
-    "category": "SG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 104,
-    "name": "CHURCHGATE",
-    "code": "CCG",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 105,
-    "name": "BHAYANDER",
-    "code": "BYR",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Mira Bhayander Municipal Corporation (Thane Zone-7)",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 106,
-    "name": "JOGESHWARI",
-    "code": "JOS",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 107,
-    "name": "PRABHADEVI",
-    "code": "PBHD",
-    "category": "SG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 108,
-    "name": "GOREGAON",
-    "code": "GMN",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 109,
-    "name": "DAHISAR",
-    "code": "DIC",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 110,
-    "name": "DADAR",
-    "code": "DDR",
-    "category": "NSG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 111,
-    "name": "BANDRA TERMINUS",
-    "code": "BDTS",
-    "category": "NSG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 112,
-    "name": "NALLASOPARA",
-    "code": "NSP",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Palghar",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 113,
-    "name": "BANDRA LOCAL",
-    "code": "BA",
-    "category": "NSG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 114,
-    "name": "KANDIVALI",
-    "code": "KILE",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 115,
-    "name": "MALAD",
-    "code": "MDD",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 116,
-    "name": "VASAI ROAD",
-    "code": "BSR",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 117,
-    "name": "VIRAR",
-    "code": "VR",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Palghar",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 118,
-    "name": "MARINE LINE",
-    "code": "MEL",
-    "category": "SG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 119,
-    "name": "CHARNI ROAD",
-    "code": "CYR",
-    "category": "SG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 120,
-    "name": "SANTACRUZ",
-    "code": "STC",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 121,
-    "name": "NAIGAON",
-    "code": "NIG",
-    "category": "SG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Palghar",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 122,
-    "name": "MUMBAI CENTRAL",
-    "code": "MMCT",
-    "category": "NSG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-04-23",
-    "expiry_date": "2027-04-23"
-  },
-  {
-    "sno": 123,
-    "name": "VILE PARLEY",
-    "code": "VLP",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 124,
-    "name": "KHAR ROAD",
-    "code": "KHAR",
-    "category": "SG-1",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 125,
-    "name": "LOWER PAREL",
-    "code": "PL",
-    "category": "SG-2",
-    "division": "MUMBAI CENTRAL",
-    "zone": "WR",
-    "district": "Greater Mumbai",
-    "state": "Maharashtra",
-    "awarded_date": "2025-05-06",
-    "expiry_date": "2027-05-06"
-  },
-  {
-    "sno": 126,
     "name": "ROORKEE",
     "code": "RK",
     "category": "NSG-3",
@@ -1512,7 +1200,7 @@
     "expiry_date": "2027-04-23"
   },
   {
-    "sno": 127,
+    "sno": 101,
     "name": "YOG NAGRI RISHIKESH",
     "code": "YNRK",
     "category": "NSG-5",
@@ -1524,7 +1212,7 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 128,
+    "sno": 102,
     "name": "HARIDWAR",
     "code": "HW",
     "category": "NSG-2",
@@ -1536,7 +1224,7 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 129,
+    "sno": 103,
     "name": "NEW DELHI",
     "code": "NDLS",
     "category": "NSG-1",
@@ -1548,7 +1236,7 @@
     "expiry_date": "2027-04-24"
   },
   {
-    "sno": 130,
+    "sno": 104,
     "name": "OLD DELHI",
     "code": "DLI",
     "category": "NSG-1",
@@ -1560,7 +1248,7 @@
     "expiry_date": "2027-04-24"
   },
   {
-    "sno": 131,
+    "sno": 105,
     "name": "HAZRAT NIZAMUDDIN",
     "code": "NZM",
     "category": "NSG-1",
@@ -1572,7 +1260,7 @@
     "expiry_date": "2027-04-24"
   },
   {
-    "sno": 132,
+    "sno": 106,
     "name": "ANAND VIHAR TERMINAL",
     "code": "ANVT",
     "category": "NSG-2",
@@ -1584,7 +1272,7 @@
     "expiry_date": "2027-04-24"
   },
   {
-    "sno": 133,
+    "sno": 107,
     "name": "DELHI SHAHDARA",
     "code": "DSA",
     "category": "NSG-3",
@@ -1596,7 +1284,7 @@
     "expiry_date": "2027-04-24"
   },
   {
-    "sno": 134,
+    "sno": 108,
     "name": "DELHI CANTT",
     "code": "DEC",
     "category": "NSG-3",
@@ -1608,7 +1296,7 @@
     "expiry_date": "2027-04-24"
   },
   {
-    "sno": 135,
+    "sno": 109,
     "name": "CHARBAGH  LUCKNOW",
     "code": "LKO",
     "category": "NSG-2",
@@ -1620,7 +1308,7 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 136,
+    "sno": 110,
     "name": "DELHI SARAI ROHILLA",
     "code": "DEE",
     "category": "NSG-2",
@@ -1632,7 +1320,7 @@
     "expiry_date": "2027-04-24"
   },
   {
-    "sno": 137,
+    "sno": 111,
     "name": "OKHLA",
     "code": "OKA",
     "category": "NSG-5",
@@ -1644,7 +1332,7 @@
     "expiry_date": "2027-04-24"
   },
   {
-    "sno": 138,
+    "sno": 112,
     "name": "LALKUAN",
     "code": "LKU",
     "category": "NSG-4",
@@ -1656,11 +1344,11 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 139,
+    "sno": 113,
     "name": "MANINAGAR",
     "code": "MAN",
     "category": "NSG-4",
-    "division": "AHMEDABAD",
+    "division": "Ahmedabad",
     "zone": "WR",
     "district": "Ahmedabad",
     "state": "Gujarat",
@@ -1668,11 +1356,11 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 140,
+    "sno": 114,
     "name": "TALALA",
     "code": "TAV",
     "category": "NSG-6",
-    "division": "BHAVNAGAR",
+    "division": "Bhavnagar",
     "zone": "WR",
     "district": "Gir Somnath",
     "state": "Gujarat",
@@ -1680,11 +1368,11 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 141,
+    "sno": 115,
     "name": "UNJHA",
     "code": "UJA",
     "category": "NSG-4",
-    "division": "AHMEDABAD",
+    "division": "Ahmedabad",
     "zone": "WR",
     "district": "Mahesana",
     "state": "Gujarat",
@@ -1692,7 +1380,7 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 142,
+    "sno": 116,
     "name": "KATHGODAM",
     "code": "KGM",
     "category": "NSG-3",
@@ -1704,11 +1392,11 @@
     "expiry_date": "2027-05-06"
   },
   {
-    "sno": 143,
+    "sno": 117,
     "name": "NILAMBUR",
     "code": "NIL",
     "category": "NSG-5",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Palakkad",
     "state": "Kerala",
@@ -1716,11 +1404,11 @@
     "expiry_date": "2027-06-11"
   },
   {
-    "sno": 144,
+    "sno": 118,
     "name": "PALAKKAD TOWN",
     "code": "PGTN",
     "category": "NSG-5",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Palakkad",
     "state": "Kerala",
@@ -1728,11 +1416,11 @@
     "expiry_date": "2027-06-11"
   },
   {
-    "sno": 145,
+    "sno": 119,
     "name": "LALITPUR",
     "code": "LAR",
     "category": "NSG-4",
-    "division": "JHANSI",
+    "division": "Jhansi",
     "zone": "NCR",
     "district": "Lalitpur",
     "state": "Uttar Pradesh",
@@ -1740,7 +1428,7 @@
     "expiry_date": "2027-06-11"
   },
   {
-    "sno": 146,
+    "sno": 120,
     "name": "PATHANKOT CANTT STATION",
     "code": "PTKC",
     "category": "NSG-3",
@@ -1752,11 +1440,11 @@
     "expiry_date": "2027-08-27"
   },
   {
-    "sno": 147,
+    "sno": 121,
     "name": "OTTAPALAM",
     "code": "OTP",
     "category": "NSG-3",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Palakkad",
     "state": "Kerala",
@@ -1764,7 +1452,7 @@
     "expiry_date": "2027-06-11"
   },
   {
-    "sno": 148,
+    "sno": 122,
     "name": "SAWAI MADHOPUR RAILWAY",
     "code": "SWM",
     "category": "NSG-3",
@@ -1776,7 +1464,7 @@
     "expiry_date": "2027-07-02"
   },
   {
-    "sno": 149,
+    "sno": 123,
     "name": "AJMER",
     "code": "AII",
     "category": "NSG-2",
@@ -1788,7 +1476,7 @@
     "expiry_date": "2027-07-02"
   },
   {
-    "sno": 150,
+    "sno": 124,
     "name": "JAIPUR",
     "code": "JP",
     "category": "NSG-2",
@@ -1800,11 +1488,11 @@
     "expiry_date": "2027-07-02"
   },
   {
-    "sno": 151,
+    "sno": 125,
     "name": "DEORIA",
     "code": "DEOS",
     "category": "NSG-3",
-    "division": "BANARAS",
+    "division": "Banaras",
     "zone": "NER",
     "district": "Gorakhpur",
     "state": "Uttar Pradesh",
@@ -1812,11 +1500,11 @@
     "expiry_date": "2027-07-02"
   },
   {
-    "sno": 152,
+    "sno": 126,
     "name": "GORAKHPUR",
     "code": "GKP",
     "category": "NSG-1",
-    "division": "LUCKNOW",
+    "division": "Lucknow",
     "zone": "NER",
     "district": "Gorakhpur",
     "state": "Uttar Pradesh",
@@ -1824,11 +1512,11 @@
     "expiry_date": "2027-07-02"
   },
   {
-    "sno": 153,
+    "sno": 127,
     "name": "PRAYAGRAJ",
     "code": "PRYJ",
     "category": "NSG-2",
-    "division": "PRAYAGRAJ",
+    "division": "Prayagraj",
     "zone": "NCR",
     "district": "Prayagraj",
     "state": "Uttar Pradesh",
@@ -1836,11 +1524,11 @@
     "expiry_date": "2027-07-02"
   },
   {
-    "sno": 154,
+    "sno": 128,
     "name": "TRIPUNITHURA",
     "code": "TRTR",
     "category": "NSG-5",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Ernakulam",
     "state": "Kerala",
@@ -1848,11 +1536,11 @@
     "expiry_date": "2027-07-02"
   },
   {
-    "sno": 155,
+    "sno": 129,
     "name": "BATHINDA",
     "code": "BTI",
     "category": "NSG-3",
-    "division": "AMBALA",
+    "division": "Ambala",
     "zone": "NR",
     "district": "Bathinda",
     "state": "Punjab",
@@ -1860,7 +1548,7 @@
     "expiry_date": "2027-07-02"
   },
   {
-    "sno": 156,
+    "sno": 130,
     "name": "PALANI",
     "code": "PLNI",
     "category": "NSG-4",
@@ -1872,7 +1560,7 @@
     "expiry_date": "2027-08-27"
   },
   {
-    "sno": 157,
+    "sno": 131,
     "name": "THOOTHUKUDI",
     "code": "TN",
     "category": "NSG-3",
@@ -1884,7 +1572,7 @@
     "expiry_date": "2027-08-27"
   },
   {
-    "sno": 158,
+    "sno": 132,
     "name": "SENGOTTAI",
     "code": "SCT",
     "category": "NSG-5",
@@ -1896,7 +1584,7 @@
     "expiry_date": "2027-08-27"
   },
   {
-    "sno": 159,
+    "sno": 133,
     "name": "TENKASI",
     "code": "TSI",
     "category": "NSG-3",
@@ -1908,7 +1596,7 @@
     "expiry_date": "2027-08-27"
   },
   {
-    "sno": 160,
+    "sno": 134,
     "name": "KURDUWADI",
     "code": "KWV",
     "category": "NSG-4",
@@ -1920,7 +1608,7 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 161,
+    "sno": 135,
     "name": "GANGAPUR ROAD",
     "code": "GUR",
     "category": "NSG-3",
@@ -1932,7 +1620,7 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 162,
+    "sno": 136,
     "name": "AKKALKOT",
     "code": "AKOR",
     "category": "NSG-5",
@@ -1944,7 +1632,7 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 163,
+    "sno": 137,
     "name": "PANDHARPUR",
     "code": "PVR",
     "category": "NSG-4",
@@ -1956,7 +1644,7 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 164,
+    "sno": 138,
     "name": "LATUR",
     "code": "LUR",
     "category": "NSG-4",
@@ -1968,7 +1656,7 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 165,
+    "sno": 139,
     "name": "DHARASHIV",
     "code": "DRSV",
     "category": "NSG-5",
@@ -1980,7 +1668,7 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 166,
+    "sno": 140,
     "name": "WADI",
     "code": "WADI",
     "category": "NSG-4",
@@ -1992,7 +1680,7 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 167,
+    "sno": 141,
     "name": "SOLAPUR",
     "code": "SUR",
     "category": "NSG-2",
@@ -2004,11 +1692,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 168,
+    "sno": 142,
     "name": "NAGERCOIL",
     "code": "NCJ",
     "category": "NSG-3",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Kanyakumari",
     "state": "Tamil Nadu",
@@ -2016,11 +1704,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 169,
+    "sno": 143,
     "name": "TIRUVALLA",
     "code": "TRVL",
     "category": "NSG-3",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Pathanamthitta",
     "state": "Kerala",
@@ -2028,11 +1716,11 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 170,
+    "sno": 144,
     "name": "BHAKTI NAGAR",
     "code": "BKNG",
     "category": "NSG-5",
-    "division": "RAJKOT",
+    "division": "Rajkot",
     "zone": "WR",
     "district": "Rajkot",
     "state": "Gujarat",
@@ -2040,11 +1728,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 171,
+    "sno": 145,
     "name": "HAPA",
     "code": "HAPA",
     "category": "NSG-5",
-    "division": "RAJKOT",
+    "division": "Rajkot",
     "zone": "WR",
     "district": "Jamnagar",
     "state": "Gujarat",
@@ -2052,7 +1740,7 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 172,
+    "sno": 146,
     "name": "NEW ALIPURDUAR",
     "code": "NOQ",
     "category": "NSG-3",
@@ -2064,11 +1752,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 173,
+    "sno": 147,
     "name": "KOKRAJHAR",
     "code": "KOJ",
     "category": "NSG-4",
-    "division": "ALIPURDUAR",
+    "division": "Alipurduar",
     "zone": "NFR",
     "district": "Kokrajhar",
     "state": "Assam",
@@ -2076,7 +1764,7 @@
     "expiry_date": "2028-01-31"
   },
   {
-    "sno": 174,
+    "sno": 148,
     "name": "FALAKATA",
     "code": "FLK",
     "category": "NSG-5",
@@ -2088,11 +1776,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 175,
+    "sno": 149,
     "name": "GOLAKGANJ",
     "code": "GKJ",
     "category": "NSG-6",
-    "division": "ALIPURDUAR",
+    "division": "Alipurduar",
     "zone": "NFR",
     "district": "Dhubri",
     "state": "Assam",
@@ -2100,7 +1788,7 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 176,
+    "sno": 150,
     "name": "NEW COOCHBEHAR",
     "code": "NCB",
     "category": "NSG-3",
@@ -2112,7 +1800,7 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 177,
+    "sno": 151,
     "name": "BINNAGURI",
     "code": "BNV",
     "category": "NSG-5",
@@ -2124,7 +1812,7 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 178,
+    "sno": 152,
     "name": "DINHATA",
     "code": "DHH",
     "category": "NSG-5",
@@ -2136,7 +1824,7 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 179,
+    "sno": 153,
     "name": "DHUPGURI",
     "code": "DQG",
     "category": "NSG-4",
@@ -2148,11 +1836,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 180,
+    "sno": 154,
     "name": "TRIVANDRUM CENTRAL",
     "code": "TVC",
     "category": "NSG-2",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thiruvananthapuram",
     "state": "Kerala",
@@ -2160,7 +1848,7 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 181,
+    "sno": 155,
     "name": "JALPAIGURI ROAD",
     "code": "JPE",
     "category": "NSG-5",
@@ -2172,7 +1860,7 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 182,
+    "sno": 156,
     "name": "NEW MAL JN",
     "code": "NMZ",
     "category": "NSG-5",
@@ -2184,11 +1872,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 183,
+    "sno": 157,
     "name": "ALAPPUZHA",
     "code": "ALLP",
     "category": "NSG-3",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Alappuzha",
     "state": "Kerala",
@@ -2196,11 +1884,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 184,
+    "sno": 158,
     "name": "SION",
     "code": "SIN",
     "category": "SG-1",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Navi Mumbai Municipal Corporation (Thane Zone-4)",
     "state": "Maharashtra",
@@ -2208,11 +1896,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 185,
+    "sno": 159,
     "name": "MATUNGA",
     "code": "MTN",
     "category": "SG-2",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Bhiwandi Municipal Corporation (Thane Zone-5)",
     "state": "Maharashtra",
@@ -2220,11 +1908,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 186,
+    "sno": 160,
     "name": "CHINCHPOKLI",
     "code": "CHG",
     "category": "SG-2",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Navi Mumbai Municipal Corporation (Thane Zone-2)",
     "state": "Maharashtra",
@@ -2232,11 +1920,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 187,
+    "sno": 161,
     "name": "DIMAPUR",
     "code": "DMV",
     "category": "NSG-3",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Dimapur",
     "state": "Nagaland",
@@ -2244,11 +1932,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 188,
+    "sno": 162,
     "name": "BYCULLA",
     "code": "BY",
     "category": "SG-2",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Navi Mumbai Municipal Corporation (Thane Zone-3)",
     "state": "Maharashtra",
@@ -2256,11 +1944,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 189,
+    "sno": 163,
     "name": "MASJID",
     "code": "MSD",
     "category": "SG-2",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2268,11 +1956,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 190,
+    "sno": 164,
     "name": "CHHATRAPATI SHIVAJI MAHARAJ TERMINUS",
     "code": "CSTM",
     "category": "NSG-1",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2280,11 +1968,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 191,
+    "sno": 165,
     "name": "DADAR",
     "code": "DDR",
     "category": "NSG-1",
-    "division": "MUMBAI CENTRAL",
+    "division": "Mumbai Central",
     "zone": "WR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2292,11 +1980,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 192,
+    "sno": 166,
     "name": "CURREY ROAD",
     "code": "CRD",
     "category": "SG-2",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2304,11 +1992,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 193,
+    "sno": 167,
     "name": "GHATKOPAR STATION",
     "code": "GC",
     "category": "SG-1",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2316,11 +2004,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 194,
+    "sno": 168,
     "name": "VARKALA",
     "code": "VAK",
     "category": "NSG-3",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thiruvananthapuram",
     "state": "Kerala",
@@ -2328,11 +2016,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 195,
+    "sno": 169,
     "name": "THIRUVANANTHAPURAM PETTAH",
     "code": "TVP",
     "category": "NSG-6",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thiruvananthapuram",
     "state": "Kerala",
@@ -2340,11 +2028,11 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 196,
+    "sno": 170,
     "name": "THIRUVANANTHAPURAM NORTH",
     "code": "TVCN",
     "category": "NSG-3",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thiruvananthapuram",
     "state": "Kerala",
@@ -2352,11 +2040,11 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 197,
+    "sno": 171,
     "name": "PAREL",
     "code": "PR",
     "category": "SG-3",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Kalyan Tahashil (Thane Zone-8)",
     "state": "Maharashtra",
@@ -2364,11 +2052,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 198,
+    "sno": 172,
     "name": "BHANDUP STATION",
     "code": "BND",
     "category": "SG-1",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2376,11 +2064,11 @@
     "expiry_date": "2028-01-29"
   },
   {
-    "sno": 199,
+    "sno": 173,
     "name": "VIKHROLI STATION",
     "code": "VK",
     "category": "SG-1",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2388,11 +2076,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 200,
+    "sno": 174,
     "name": "VIDYAVIHAR STATION",
     "code": "VVH",
     "category": "SG-2",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Thane Municipal Corporation (Thane Zone-1)",
     "state": "Maharashtra",
@@ -2400,11 +2088,11 @@
     "expiry_date": "2027-10-24"
   },
   {
-    "sno": 201,
+    "sno": 175,
     "name": "ERNAKULAM TOWN",
     "code": "ERN",
     "category": "NSG-2",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Ernakulam",
     "state": "Kerala",
@@ -2412,11 +2100,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 202,
+    "sno": 176,
     "name": "AMBALAPUZHA",
     "code": "AMPA",
     "category": "NSG-5",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Alappuzha",
     "state": "Kerala",
@@ -2424,7 +2112,7 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 203,
+    "sno": 177,
     "name": "MANGALORE CENTRAL",
     "code": "MAQ",
     "category": "NSG-2",
@@ -2436,7 +2124,7 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 204,
+    "sno": 178,
     "name": "MANGALORE",
     "code": "MAJN",
     "category": "NSG-3",
@@ -2448,11 +2136,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 205,
+    "sno": 179,
     "name": "ERODE",
     "code": "ETW",
     "category": "NSG-2",
-    "division": "SALEM",
+    "division": "Salem",
     "zone": "SR",
     "district": "Erode",
     "state": "Tamil Nadu",
@@ -2460,11 +2148,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 206,
+    "sno": 180,
     "name": "MULUND STATION",
     "code": "MLND",
     "category": "SG-1",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Navi Mumbai Municipal Corporation (Thane Zone-3)",
     "state": "Maharashtra",
@@ -2472,11 +2160,11 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 207,
+    "sno": 181,
     "name": "KALVA STATION",
     "code": "KLVA",
     "category": "SG-2",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Navi Mumbai Municipal Corporation (Thane Zone-3)",
     "state": "Maharashtra",
@@ -2484,11 +2172,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 208,
+    "sno": 182,
     "name": "THANE",
     "code": "TNA",
     "category": "NSG-1",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Navi Mumbai Municipal Corporation (Thane Zone-4)",
     "state": "Maharashtra",
@@ -2496,11 +2184,11 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 209,
+    "sno": 183,
     "name": "MAVELIKARA",
     "code": "MVLK",
     "category": "NSG-5",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Alappuzha",
     "state": "Kerala",
@@ -2508,11 +2196,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 210,
+    "sno": 184,
     "name": "PARASSALA",
     "code": "PASA",
     "category": "NSG-5",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thiruvananthapuram",
     "state": "Kerala",
@@ -2520,11 +2208,11 @@
     "expiry_date": "2027-12-01"
   },
   {
-    "sno": 211,
+    "sno": 185,
     "name": "KOLLAM",
     "code": "QLN",
     "category": "NSG-2",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Kollam",
     "state": "Kerala",
@@ -2532,11 +2220,11 @@
     "expiry_date": "2027-12-01"
   },
   {
-    "sno": 212,
+    "sno": 186,
     "name": "CHANGANACHERI",
     "code": "CGY",
     "category": "NSG-4",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Kottayam",
     "state": "Kerala",
@@ -2544,11 +2232,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 213,
+    "sno": 187,
     "name": "ALUVA",
     "code": "AWY",
     "category": "NSG-3",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Ernakulam",
     "state": "Kerala",
@@ -2556,11 +2244,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 214,
+    "sno": 188,
     "name": "THRISSUR",
     "code": "TCR",
     "category": "NSG-2",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thrissur",
     "state": "Kerala",
@@ -2568,11 +2256,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 215,
+    "sno": 189,
     "name": "ERNAKULAM",
     "code": "ERS",
     "category": "NSG-2",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Ernakulam",
     "state": "Kerala",
@@ -2580,11 +2268,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 216,
+    "sno": 190,
     "name": "KARUNAGAPPALLY",
     "code": "KPY",
     "category": "NSG-4",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Kollam",
     "state": "Kerala",
@@ -2592,11 +2280,11 @@
     "expiry_date": "2027-12-01"
   },
   {
-    "sno": 217,
+    "sno": 191,
     "name": "CHENGANNUR",
     "code": "CNGR",
     "category": "NSG-3",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Alappuzha",
     "state": "Kerala",
@@ -2604,11 +2292,11 @@
     "expiry_date": "2027-12-04"
   },
   {
-    "sno": 218,
+    "sno": 192,
     "name": "VILLIVAKKAM",
     "code": "VLK",
     "category": "SG-3",
-    "division": "CHENNAI",
+    "division": "Chennai",
     "zone": "SR",
     "district": "Thiruvallur",
     "state": "Tamil Nadu",
@@ -2616,11 +2304,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 219,
+    "sno": 193,
     "name": "SANDHURST ROAD",
     "code": "SNRD",
     "category": "SG-2",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2628,11 +2316,11 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 220,
+    "sno": 194,
     "name": "KURLA",
     "code": "CLA",
     "category": "SG-1",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2640,11 +2328,11 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 221,
+    "sno": 195,
     "name": "KANJURMARG",
     "code": "KJRD",
     "category": "SG-2",
-    "division": "MUMBAI",
+    "division": "Mumbai",
     "zone": "CR",
     "district": "Greater Mumbai",
     "state": "Maharashtra",
@@ -2652,11 +2340,11 @@
     "expiry_date": "2027-11-28"
   },
   {
-    "sno": 222,
+    "sno": 196,
     "name": "ANAND",
     "code": "ANND",
     "category": "NSG-3",
-    "division": "VADODARA",
+    "division": "Vadodara",
     "zone": "WR",
     "district": "Anand",
     "state": "Gujarat",
@@ -2664,11 +2352,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 223,
+    "sno": 197,
     "name": "PURATCHI THALAIVAR DR MG RAMACHANDRAN CENTRAL",
     "code": "MAS",
     "category": "NSG-1",
-    "division": "CHENNAI",
+    "division": "Chennai",
     "zone": "SR",
     "district": "Chennai",
     "state": "Tamil Nadu",
@@ -2676,11 +2364,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 224,
+    "sno": 198,
     "name": "VANIYAMBADI",
     "code": "VN",
     "category": "NSG-5",
-    "division": "CHENNAI",
+    "division": "Chennai",
     "zone": "SR",
     "district": "Vellore",
     "state": "Tamil Nadu",
@@ -2688,7 +2376,7 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 225,
+    "sno": 199,
     "name": "RAJAPALAYAM",
     "code": "RJPM",
     "category": "NSG-4",
@@ -2700,11 +2388,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 226,
+    "sno": 200,
     "name": "PARAPANANGADI",
     "code": "PGI",
     "category": "NSG-5",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Malappuram",
     "state": "Kerala",
@@ -2712,11 +2400,11 @@
     "expiry_date": "2028-01-29"
   },
   {
-    "sno": 227,
+    "sno": 201,
     "name": "MOORE MARKET COMPLEX-CHENNAI",
     "code": "MASS",
     "category": "SG-2",
-    "division": "CHENNAI",
+    "division": "Chennai",
     "zone": "SR",
     "district": "Chennai",
     "state": "Tamil Nadu",
@@ -2724,11 +2412,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 228,
+    "sno": 202,
     "name": "CHENNAI BEACH",
     "code": "MSB",
     "category": "NSG-2",
-    "division": "CHENNAI",
+    "division": "Chennai",
     "zone": "SR",
     "district": "Chennai",
     "state": "Tamil Nadu",
@@ -2736,11 +2424,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 229,
+    "sno": 203,
     "name": "TIRUR",
     "code": "TIR",
     "category": "NSG-3",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Malappuram",
     "state": "Kerala",
@@ -2748,11 +2436,11 @@
     "expiry_date": "2028-01-29"
   },
   {
-    "sno": 230,
+    "sno": 204,
     "name": "TIRUCHIRAPALLI FORT",
     "code": "TP",
     "category": "NSG-5",
-    "division": "TIRUCHIRAPALLI",
+    "division": "Tiruchirapalli",
     "zone": "SR",
     "district": "Tiruchirappalli",
     "state": "Tamil Nadu",
@@ -2760,11 +2448,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 231,
+    "sno": 205,
     "name": "PALAKKAD",
     "code": "PGT",
     "category": "NSG-2",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Palakkad",
     "state": "Kerala",
@@ -2772,11 +2460,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 232,
+    "sno": 206,
     "name": "SHORANUR",
     "code": "SRR",
     "category": "NSG-3",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Palakkad",
     "state": "Kerala",
@@ -2784,11 +2472,11 @@
     "expiry_date": "2028-01-29"
   },
   {
-    "sno": 233,
+    "sno": 207,
     "name": "KOTTAYAM",
     "code": "KTYM",
     "category": "NSG-3",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Kottayam",
     "state": "Kerala",
@@ -2796,11 +2484,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 234,
+    "sno": 208,
     "name": "VADAKARA",
     "code": "BDJ",
     "category": "NSG-3",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kozhikode",
     "state": "Kerala",
@@ -2808,11 +2496,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 235,
+    "sno": 209,
     "name": "THANJAVUR",
     "code": "TJ",
     "category": "NSG-3",
-    "division": "TIRUCHIRAPALLI",
+    "division": "Tiruchirapalli",
     "zone": "SR",
     "district": "Thanjavur",
     "state": "Tamil Nadu",
@@ -2820,11 +2508,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 236,
+    "sno": 210,
     "name": "NAGAPATTINAM",
     "code": "NGT",
     "category": "NSG-3",
-    "division": "TIRUCHIRAPALLI",
+    "division": "Tiruchirapalli",
     "zone": "SR",
     "district": "Nagapattinam",
     "state": "Tamil Nadu",
@@ -2832,11 +2520,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 237,
+    "sno": 211,
     "name": "VELANKANNI",
     "code": "VLKN",
     "category": "NSG-5",
-    "division": "TIRUCHIRAPALLI",
+    "division": "Tiruchirapalli",
     "zone": "SR",
     "district": "Nagapattinam",
     "state": "Tamil Nadu",
@@ -2844,11 +2532,11 @@
     "expiry_date": "2028-01-01"
   },
   {
-    "sno": 238,
+    "sno": 212,
     "name": "NEYYATTINKARA",
     "code": "NYY",
     "category": "NSG-5",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thiruvananthapuram",
     "state": "Kerala",
@@ -2856,11 +2544,11 @@
     "expiry_date": "2028-01-29"
   },
   {
-    "sno": 239,
+    "sno": 213,
     "name": "KOZHIKODE",
     "code": "CLT",
     "category": "NSG-2",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kozhikode",
     "state": "Kerala",
@@ -2868,11 +2556,11 @@
     "expiry_date": "2028-01-29"
   },
   {
-    "sno": 240,
+    "sno": 214,
     "name": "POLLACHI",
     "code": "POY",
     "category": "NSG-5",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Coimbatore",
     "state": "Tamil Nadu",
@@ -2880,7 +2568,7 @@
     "expiry_date": "2028-01-29"
   },
   {
-    "sno": 241,
+    "sno": 215,
     "name": "BALLY",
     "code": "BLY",
     "category": "SG-3",
@@ -2892,7 +2580,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 242,
+    "sno": 216,
     "name": "HOWRAH",
     "code": "HWH",
     "category": "NSG-1",
@@ -2904,11 +2592,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 243,
+    "sno": 217,
     "name": "CHALAKKUDI",
     "code": "CKI",
     "category": "NSG-5",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Thrissur",
     "state": "Kerala",
@@ -2916,7 +2604,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 244,
+    "sno": 218,
     "name": "RAMESWARAM",
     "code": "RMM",
     "category": "NSG-3",
@@ -2928,11 +2616,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 245,
+    "sno": 219,
     "name": "KANNUR",
     "code": "CAN",
     "category": "NSG-2",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kannur",
     "state": "Kerala",
@@ -2940,11 +2628,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 246,
+    "sno": 220,
     "name": "ANGAMALY",
     "code": "AFK",
     "category": "NSG-4",
-    "division": "THIRUVANANTHAPURAM",
+    "division": "Thiruvananthapuram",
     "zone": "SR",
     "district": "Ernakulam",
     "state": "Kerala",
@@ -2952,11 +2640,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 247,
+    "sno": 221,
     "name": "SRIRANGAM",
     "code": "SRGM",
     "category": "NSG-5",
-    "division": "TIRUCHIRAPALLI",
+    "division": "Tiruchirapalli",
     "zone": "SR",
     "district": "Tiruchirappalli",
     "state": "Tamil Nadu",
@@ -2964,11 +2652,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 248,
+    "sno": 222,
     "name": "BADARPUR",
     "code": "BPB",
     "category": "NSG-5",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Karimganj",
     "state": "Assam",
@@ -2976,11 +2664,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 249,
+    "sno": 223,
     "name": "DIPHU",
     "code": "DPU",
     "category": "NSG-5",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Karbi Anglong",
     "state": "Assam",
@@ -2988,11 +2676,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 250,
+    "sno": 224,
     "name": "ATTUR",
     "code": "ATU",
     "category": "NSG-5",
-    "division": "SALEM",
+    "division": "Salem",
     "zone": "SR",
     "district": "Salem",
     "state": "Tamil Nadu",
@@ -3000,11 +2688,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 251,
+    "sno": 225,
     "name": "SILCHAR",
     "code": "SCL",
     "category": "NSG-4",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Cachar",
     "state": "Assam",
@@ -3012,11 +2700,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 252,
+    "sno": 226,
     "name": "SARUPATHPAR",
     "code": "SZR",
     "category": "NSG-5",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Golaghat",
     "state": "Assam",
@@ -3024,11 +2712,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 253,
+    "sno": 227,
     "name": "NEW HAFLONG",
     "code": "NHLG",
     "category": "NSG-4",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Dima Hasao",
     "state": "Assam",
@@ -3036,11 +2724,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 254,
+    "sno": 228,
     "name": "LUMBDING",
     "code": "LMG",
     "category": "NSG-4",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Hojai",
     "state": "Assam",
@@ -3048,11 +2736,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 255,
+    "sno": 229,
     "name": "JAGIROAD",
     "code": "JID",
     "category": "NSG-5",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Marigaon",
     "state": "Assam",
@@ -3060,11 +2748,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 256,
+    "sno": 230,
     "name": "KARIMGANJ",
     "code": "KXJ",
     "category": "NSG-3",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Karimganj",
     "state": "Assam",
@@ -3072,11 +2760,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 257,
+    "sno": 231,
     "name": "LANKA",
     "code": "LKA",
     "category": "NSG-5",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Hojai",
     "state": "Assam",
@@ -3084,11 +2772,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 258,
+    "sno": 232,
     "name": "HOJAI",
     "code": "HJI",
     "category": "NSG-5",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Hojai",
     "state": "Assam",
@@ -3096,7 +2784,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 259,
+    "sno": 233,
     "name": "TALEGAON",
     "code": "TGN",
     "category": "SG-3",
@@ -3108,7 +2796,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 260,
+    "sno": 234,
     "name": "KARAD",
     "code": "KRD",
     "category": "NSG-5",
@@ -3120,7 +2808,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 261,
+    "sno": 235,
     "name": "SANGLI",
     "code": "SLI",
     "category": "NSG-4",
@@ -3132,7 +2820,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 262,
+    "sno": 236,
     "name": "HADAPSAR",
     "code": "HDP",
     "category": "NSG-6",
@@ -3144,7 +2832,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 263,
+    "sno": 237,
     "name": "AKURDI",
     "code": "AKRD",
     "category": "SG-3",
@@ -3156,7 +2844,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 264,
+    "sno": 238,
     "name": "BARAMATI",
     "code": "BRMT",
     "category": "NSG-5",
@@ -3168,11 +2856,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 265,
+    "sno": 239,
     "name": "CHAPARMUKH",
     "code": "CPKK",
     "category": "NSG-5",
-    "division": "LUMDING",
+    "division": "Lumding",
     "zone": "NFR",
     "district": "Nagaon",
     "state": "Assam",
@@ -3180,7 +2868,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 266,
+    "sno": 240,
     "name": "KOVILPATTI",
     "code": "CVP",
     "category": "NSG-3",
@@ -3192,23 +2880,23 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 267,
+    "sno": 241,
     "name": "ROURKELA",
     "code": "ROU",
     "category": "NSG-3",
     "division": "Chakradharpur",
     "zone": "SER",
     "district": "SUNDARGARH(EXCEPT MUNICIPAL CORPORATION)",
-    "state": "Orissa",
+    "state": "Odisha",
     "awarded_date": "2026-03-30",
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 268,
+    "sno": 242,
     "name": "UDHAGAMANDALAM",
     "code": "UAM",
     "category": "NSG-4",
-    "division": "SALEM",
+    "division": "Salem",
     "zone": "SR",
     "district": "The Nilgiris",
     "state": "Tamil Nadu",
@@ -3216,55 +2904,55 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 269,
+    "sno": 243,
     "name": "JHARSUGUDA",
     "code": "JSG",
     "category": "NSG-3",
     "division": "Chakradharpur",
     "zone": "SER",
     "district": "JHARSUGUDA",
-    "state": "Orissa",
+    "state": "Odisha",
     "awarded_date": "2026-03-30",
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 270,
+    "sno": 244,
     "name": "BARGARH",
     "code": "BRG",
     "category": "NSG-5",
     "division": "Sambalpur",
     "zone": "ECOR",
     "district": "BARAGARH",
-    "state": "Orissa",
+    "state": "Odisha",
     "awarded_date": "2026-03-30",
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 271,
+    "sno": 245,
     "name": "SAMBALPUR",
     "code": "SBP",
     "category": "NSG-3",
     "division": "Sambalpur",
     "zone": "ECOR",
     "district": "SAMBALPUR MUNICIPAL CORPORATION",
-    "state": "Orissa",
+    "state": "Odisha",
     "awarded_date": "2026-03-30",
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 272,
+    "sno": 246,
     "name": "TITILAGARH",
     "code": "TIG",
     "category": "NSG-4",
     "division": "Sambalpur",
     "zone": "ECOR",
     "district": "BOLANGIR",
-    "state": "Orissa",
+    "state": "Odisha",
     "awarded_date": "2026-03-30",
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 273,
+    "sno": 247,
     "name": "THIRUCHENDUR",
     "code": "TCN",
     "category": "NSG-4",
@@ -3276,11 +2964,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 274,
+    "sno": 248,
     "name": "KUMBAKONAM",
     "code": "KMU",
     "category": "NSG-3",
-    "division": "TIRUCHIRAPALLI",
+    "division": "Tiruchirapalli",
     "zone": "SR",
     "district": "Thanjavur",
     "state": "Tamil Nadu",
@@ -3288,7 +2976,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 275,
+    "sno": 249,
     "name": "HASSAN",
     "code": "HAS",
     "category": "NSG-4",
@@ -3300,11 +2988,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 276,
+    "sno": 250,
     "name": "CUDDALORE PORT",
     "code": "CUPJ",
     "category": "NSG-5",
-    "division": "TIRUCHIRAPALLI",
+    "division": "Tiruchirapalli",
     "zone": "SR",
     "district": "Cuddalore",
     "state": "Tamil Nadu",
@@ -3312,7 +3000,7 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 277,
+    "sno": 251,
     "name": "TENI",
     "code": "TENI",
     "category": "NSG-5",
@@ -3324,11 +3012,11 @@
     "expiry_date": "2028-03-30"
   },
   {
-    "sno": 278,
+    "sno": 252,
     "name": "TIRUPPUR",
     "code": "TUP",
     "category": "NSG-3",
-    "division": "SALEM",
+    "division": "Salem",
     "zone": "SR",
     "district": "Tirupur",
     "state": "Tamil Nadu",
@@ -3336,11 +3024,11 @@
     "expiry_date": "2028-06-02"
   },
   {
-    "sno": 279,
+    "sno": 253,
     "name": "KASARAGOD",
     "code": "KGQ",
     "category": "NSG-3",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kasaragod",
     "state": "Kerala",
@@ -3348,11 +3036,11 @@
     "expiry_date": "2028-06-02"
   },
   {
-    "sno": 280,
+    "sno": 254,
     "name": "KANHANGAD",
     "code": "KZE",
     "category": "NSG-4",
-    "division": "PALAKKAD",
+    "division": "Palakkad",
     "zone": "SR",
     "district": "Kasaragod",
     "state": "Kerala",
@@ -3360,11 +3048,11 @@
     "expiry_date": "2028-06-02"
   },
   {
-    "sno": 281,
+    "sno": 255,
     "name": "TIRUCHIRAPPALLI",
     "code": "TPJ",
     "category": "NSG-2",
-    "division": "TIRUCHIRAPALLI",
+    "division": "Tiruchirapalli",
     "zone": "SR",
     "district": "Tiruchirappalli",
     "state": "Tamil Nadu",
@@ -3372,11 +3060,11 @@
     "expiry_date": "2028-06-02"
   },
   {
-    "sno": 282,
+    "sno": 256,
     "name": "KARUR",
     "code": "KRR",
     "category": "NSG-4",
-    "division": "SALEM",
+    "division": "Salem",
     "zone": "SR",
     "district": "Karur",
     "state": "Tamil Nadu",
@@ -3384,11 +3072,11 @@
     "expiry_date": "2028-06-02"
   },
   {
-    "sno": 283,
+    "sno": 257,
     "name": "VIJAYAWADA",
     "code": "NTR",
     "category": "NSG-1",
-    "division": "VIJAYAWADA",
+    "division": "Vijayawada",
     "zone": "SCR",
     "district": "VIJAYAWADA",
     "state": "ANDHRA PRADESH",
@@ -3396,15 +3084,351 @@
     "expiry_date": "2027-01-16"
   },
   {
-    "sno": 284,
+    "sno": 258,
+    "name": "PANDHURNA",
+    "code": "PAR",
+    "category": "NSG-5",
+    "division": "Nagpur",
+    "zone": "CR",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 259,
+    "name": "AMLA",
+    "code": "AMLA",
+    "category": "NSG-5",
+    "division": "Nagpur",
+    "zone": "CR",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 260,
+    "name": "PARAVUR",
+    "code": "PVU",
+    "category": "NSG-5",
+    "division": "Thiruvananthapuram",
+    "zone": "SR",
+    "district": "Kollam",
+    "state": "Kerala",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 261,
+    "name": "VILLUPURAM",
+    "code": "VM",
+    "category": "NSG-3",
+    "division": "Tiruchirappalli",
+    "zone": "SR",
+    "district": "Viluppuram",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 262,
+    "name": "BETUL",
+    "code": "BZU",
+    "category": "NSG-4",
+    "division": "Nagpur",
+    "zone": "CR",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 263,
+    "name": "DHANBAD",
+    "code": "DHN",
+    "category": "NSG-2",
+    "division": "Dhanbad",
+    "zone": "ECR",
+    "district": "Dhanbad",
+    "state": "Jharkhand",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 264,
+    "name": "NAGERCOIL TOWN",
+    "code": "NJT",
+    "category": "NSG-5",
+    "division": "Thiruvananthapuram",
+    "zone": "SR",
+    "district": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 265,
+    "name": "KANYAKUMARI",
+    "code": "CAPE",
+    "category": "NSG-4",
+    "division": "Thiruvananthapuram",
+    "zone": "SR",
+    "district": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 266,
+    "name": "MADURAI",
+    "code": "MDU",
+    "category": "NSG-2",
+    "division": "Madurai",
+    "zone": "SR",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 267,
+    "name": "DINDIGUL",
+    "code": "DG",
+    "category": "NSG-3",
+    "division": "Madurai",
+    "zone": "SR",
+    "district": "Dindigul",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 268,
+    "name": "NAMAKKAL",
+    "code": "NMKL",
+    "category": "NSG-5",
+    "division": "Salem",
+    "zone": "SR",
+    "district": "Namakkal",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 269,
+    "name": "KORATTUR",
+    "code": "KOTR",
+    "category": "SG-3",
+    "division": "Chennai",
+    "zone": "SR",
+    "district": "Thiruvallur",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 270,
+    "name": "AVADI",
+    "code": "AVD",
+    "category": "NSG-2",
+    "division": "Chennai",
+    "zone": "SR",
+    "district": "Thiruvallur",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 271,
+    "name": "NETAJI SUBHASH CHANDRA BOSE ITWARI",
+    "code": "NITR",
+    "category": "NSG-4",
+    "division": "Nagpur",
+    "zone": "SECR",
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 272,
+    "name": "MANDYA",
+    "code": "MYA",
+    "category": "NSG-3",
+    "division": "Bangalore",
+    "zone": "SWR",
+    "district": "Mandya",
+    "state": "Karnataka",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 273,
+    "name": "COIMBATORE",
+    "code": "CBE",
+    "category": "NSG-2",
+    "division": "Salem",
+    "zone": "SR",
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 274,
+    "name": "VIZIANAGARAM",
+    "code": "VZM",
+    "category": "NSG-3",
+    "division": "Visakhapatnam",
+    "zone": "SCOR",
+    "district": "Vizianagaram",
+    "state": "Andhra Pradesh",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 275,
     "name": "VISAKHAPATNAM",
     "code": "VSKP",
     "category": "NSG-1",
-    "division": "VISAKHAPATNAM",
-    "zone": "SCOR",
-    "district": "VISHAKAPATTINAM",
-    "state": "ANDHRA PRADESH",
-    "awarded_date": "2024-09-12",
-    "expiry_date": "2026-09-12"
+    "division": "Visakhapatnam",
+    "zone": "ECOR",
+    "district": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 276,
+    "name": "SRIKAKULAM",
+    "code": "CHE",
+    "category": "NSG-3",
+    "division": "Visakhapatnam",
+    "zone": "ECOR",
+    "district": "Srikakulam",
+    "state": "Andhra Pradesh",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 277,
+    "name": "KUZHITHURAI",
+    "code": "KZT",
+    "category": "NSG-5",
+    "division": "Thiruvananthapuram",
+    "zone": "SR",
+    "district": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 278,
+    "name": "PIRAVOM ROAD",
+    "code": "PVRD",
+    "category": "NSG-5",
+    "division": "Thiruvananthapuram",
+    "zone": "SR",
+    "district": "Kottayam",
+    "state": "Kerala",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 279,
+    "name": "RANGIYA",
+    "code": "RNY",
+    "category": "NSG-3",
+    "division": "Rangiya",
+    "zone": "NFR",
+    "district": "Kamrup Metropolitan Dist.",
+    "state": "Assam",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 280,
+    "name": "CHIRAYINKEEZHU",
+    "code": "CRY",
+    "category": "NSG-5",
+    "division": "Thiruvananthapuram",
+    "zone": "SR",
+    "district": "Thiruvananthapuram",
+    "state": "Kerala",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 281,
+    "name": "KADAKAVUR",
+    "code": "KVU",
+    "category": "NSG-6",
+    "division": "Thiruvananthapuram",
+    "zone": "SR",
+    "district": "Thiruvananthapuram",
+    "state": "Kerala",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 282,
+    "name": "TIRUNELVELI",
+    "code": "TEN",
+    "category": "NSG-2",
+    "division": "Madurai",
+    "zone": "SR",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 283,
+    "name": "KALLAI",
+    "code": "KUL",
+    "category": "NSG-6",
+    "division": "Palakkad",
+    "zone": "SR",
+    "district": "Kozhikode",
+    "state": "Kerala",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 284,
+    "name": "DABRA",
+    "code": "DBA",
+    "category": "NSG-4",
+    "division": "Jhansi",
+    "zone": "NCR",
+    "district": "Gwalior",
+    "state": "Madhya Pradesh",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 285,
+    "name": "VALLIYOOR",
+    "code": "VLY",
+    "category": "NSG-5",
+    "division": "Thiruvananthapuram",
+    "zone": "SR",
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
+  },
+  {
+    "sno": 286,
+    "name": "GWALIOR",
+    "code": "GWL",
+    "category": "NSG-2",
+    "division": "Jhansi",
+    "zone": "NCR",
+    "district": "Gwalior",
+    "state": "Madhya Pradesh",
+    "awarded_date": "2026-12-10",
+    "expiry_date": "2028-12-10"
   }
 ]
