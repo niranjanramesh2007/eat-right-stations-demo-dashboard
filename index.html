@@ -399,7 +399,10 @@
     }
     #map {
       height: 500px;
-      width: 100%
+      width: 100%;
+    }
+    #map.map-locked {
+      touch-action: pan-y pinch-zoom !important;
     }
     .map-legend {
       position: absolute;
@@ -878,6 +881,9 @@
       }
     }
     @media(max-width:768px) {
+      #map {
+        height: 360px;
+      }
       #kpi-row {
         grid-template-columns: repeat(2, 1fr)
       }
@@ -919,6 +925,9 @@
       }
     }
     @media(max-width:480px) {
+      #map {
+        height: 320px;
+      }
       #kpi-row {
         grid-template-columns: 1fr 1fr
       }
@@ -1229,7 +1238,7 @@
       </div>
       <div class="kpi-card clickable-kpi" style="--kpi-color:#ec4899;position:relative;overflow:visible;" onclick="toggleDivisionsKpiList(event)">
         <div class="kpi-icon">🏢</div>
-        <div class="kpi-val" id="k-divisions">49</div>
+        <div class="kpi-val" id="k-divisions">48</div>
         <div class="kpi-label" style="display:flex;align-items:center;justify-content:center;gap:4px">
           Divisions
           <span style="font-size:9px;opacity:0.8">&#9660;</span>
@@ -1237,7 +1246,7 @@
         <div class="kpi-sub">Click to view list</div>
         <div class="kpi-dropdown" id="kpi-divisions-dropdown" onclick="event.stopPropagation()">
           <div class="kpi-dropdown-header">
-            <span>Active Divisions (<span id="kpi-div-count">49</span>)</span>
+            <span>Active Divisions (<span id="kpi-div-count">48</span>)</span>
             <button class="kpi-dropdown-close" onclick="toggleDivisionsKpiList(event)">✕</button>
           </div>
           <div class="kpi-dropdown-body" id="kpi-divisions-list"></div>
@@ -1256,6 +1265,7 @@
               <option value="state">State</option>
               <option value="district">District</option>
             </select>
+            <button class="map-btn" onclick="resetIndiaView()" title="Reset map to India view">⌖ Reset View</button>
           </div>
         </div>
         <div style="position:relative">
@@ -1636,8 +1646,8 @@
       {"sno": 173, "name": "VIDYAVIHAR STATION", "code": "VVH", "category": "SG-2", "division": "Mumbai", "zone": "CR", "district": "Thane Municipal Corporation (Thane Zone-1)", "state": "Maharashtra", "awarded_date": "2025-10-24", "expiry_date": "2027-10-24"},
       {"sno": 174, "name": "ERNAKULAM TOWN", "code": "ERN", "category": "NSG-2", "division": "Thiruvananthapuram", "zone": "SR", "district": "Ernakulam", "state": "Kerala", "awarded_date": "2025-12-04", "expiry_date": "2027-12-04"},
       {"sno": 175, "name": "AMBALAPUZHA", "code": "AMPA", "category": "NSG-5", "division": "Thiruvananthapuram", "zone": "SR", "district": "Alappuzha", "state": "Kerala", "awarded_date": "2025-12-04", "expiry_date": "2027-12-04"},
-      {"sno": 176, "name": "MANGALORE CENTRAL", "code": "MAQ", "category": "NSG-2", "division": "Palakkad", "zone": "SR", "district": "Dakshina Kannada", "state": "Karnataka", "awarded_date": "2026-01-01", "expiry_date": "2028-01-01"},
-      {"sno": 177, "name": "MANGALORE", "code": "MAJN", "category": "NSG-3", "division": "Palakkad", "zone": "SR", "district": "Dakshina Kannada", "state": "Karnataka", "awarded_date": "2026-01-01", "expiry_date": "2028-01-01"},
+      {"sno": 176, "name": "MANGALURU CENTRAL", "code": "MAQ", "category": "NSG-2", "division": "Palakkad", "zone": "SWR", "district": "Dakshina Kannada", "state": "Karnataka", "awarded_date": "2026-01-01", "expiry_date": "2028-01-01"},
+      {"sno": 177, "name": "MANGALORE JUNCTION", "code": "MAJN", "category": "NSG-3", "division": "Palakkad", "zone": "SWR", "district": "Dakshina Kannada", "state": "Karnataka", "awarded_date": "2026-01-01", "expiry_date": "2028-01-01"},
       {"sno": 178, "name": "ERODE", "code": "ETW", "category": "NSG-2", "division": "Salem", "zone": "SR", "district": "Erode", "state": "Tamil Nadu", "awarded_date": "2026-01-01", "expiry_date": "2028-01-01"},
       {"sno": 179, "name": "MULUND STATION", "code": "MLND", "category": "SG-1", "division": "Mumbai", "zone": "CR", "district": "Navi Mumbai Municipal Corporation (Thane Zone-3)", "state": "Maharashtra", "awarded_date": "2025-11-28", "expiry_date": "2027-11-28"},
       {"sno": 180, "name": "KALVA STATION", "code": "KLVA", "category": "SG-2", "division": "Mumbai", "zone": "CR", "district": "Navi Mumbai Municipal Corporation (Thane Zone-3)", "state": "Maharashtra", "awarded_date": "2026-01-01", "expiry_date": "2028-01-01"},
@@ -1719,7 +1729,7 @@
       {"sno": 256, "name": "PANDHURNA", "code": "PAR", "category": "NSG-5", "division": "Nagpur", "zone": "CR", "district": "Nagpur", "state": "Maharashtra", "awarded_date": "2026-12-10", "expiry_date": "2028-12-10"},
       {"sno": 257, "name": "AMLA", "code": "AMLA", "category": "NSG-5", "division": "Nagpur", "zone": "CR", "district": "Nagpur", "state": "Maharashtra", "awarded_date": "2026-12-10", "expiry_date": "2028-12-10"},
       {"sno": 258, "name": "PARAVUR", "code": "PVU", "category": "NSG-5", "division": "Thiruvananthapuram", "zone": "SR", "district": "Kollam", "state": "Kerala", "awarded_date": "2026-12-10", "expiry_date": "2028-12-10"},
-      {"sno": 259, "name": "VILLUPURAM", "code": "VM", "category": "NSG-3", "division": "Tiruchirappalli", "zone": "SR", "district": "Viluppuram", "state": "Tamil Nadu", "awarded_date": "2026-12-10", "expiry_date": "2028-12-10"},
+      {"sno": 259, "name": "VILLUPURAM", "code": "VM", "category": "NSG-3", "division": "Tiruchirapalli", "zone": "SR", "district": "Viluppuram", "state": "Tamil Nadu", "awarded_date": "2026-12-10", "expiry_date": "2028-12-10"},
       {"sno": 260, "name": "BETUL", "code": "BZU", "category": "NSG-4", "division": "Nagpur", "zone": "CR", "district": "Nagpur", "state": "Maharashtra", "awarded_date": "2026-12-10", "expiry_date": "2028-12-10"},
       {"sno": 261, "name": "DHANBAD", "code": "DHN", "category": "NSG-2", "division": "Dhanbad", "zone": "ECR", "district": "Dhanbad", "state": "Jharkhand", "awarded_date": "2026-12-10", "expiry_date": "2028-12-10"},
       {"sno": 262, "name": "NAGERCOIL TOWN", "code": "NJT", "category": "NSG-5", "division": "Thiruvananthapuram", "zone": "SR", "district": "Kanyakumari", "state": "Tamil Nadu", "awarded_date": "2026-12-10", "expiry_date": "2028-12-10"},
@@ -2068,40 +2078,111 @@
         listContainer.innerHTML = uniqueDivs.map(div => `<span class="kpi-div-chip">${div}</span>`).join('');
       }
     }
+    const INDIA_BOUNDS = L.latLngBounds([6.7, 68.1], [37.1, 97.4]);
+    const PAN_BOUNDS = L.latLngBounds([-2.0, 52.0], [44.0, 112.0]);
+    let isClampingMap = false;
+    function clampCenterToIndia() {
+      if (!map || isClampingMap) return;
+      const fitZoom = map.getMinZoom();
+      if (map.getZoom() <= fitZoom + 0.05) return;
+      const c = map.getCenter();
+      if (!INDIA_BOUNDS.contains(c)) {
+        const clampedLat = Math.max(INDIA_BOUNDS.getSouth(), Math.min(INDIA_BOUNDS.getNorth(), c.lat));
+        const clampedLng = Math.max(INDIA_BOUNDS.getWest(), Math.min(INDIA_BOUNDS.getEast(), c.lng));
+        isClampingMap = true;
+        map.panTo([clampedLat, clampedLng], { animate: true, duration: 0.25 });
+        setTimeout(() => { isClampingMap = false; }, 300);
+      }
+    }
+    function syncMapLock() {
+      if (!map) return;
+      const fitZoom = map.getBoundsZoom(INDIA_BOUNDS, false);
+      map.setMinZoom(fitZoom);
+      if (map.getZoom() <= fitZoom + 0.05) {
+        map.dragging.disable();
+        document.getElementById('map').classList.add('map-locked');
+        if (!isClampingMap) {
+          isClampingMap = true;
+          map.fitBounds(INDIA_BOUNDS, { animate: false });
+          isClampingMap = false;
+        }
+      } else {
+        map.dragging.enable();
+        document.getElementById('map').classList.remove('map-locked');
+        clampCenterToIndia();
+      }
+    }
+    function resetIndiaView() {
+      if (!map) return;
+      const fitZoom = map.getBoundsZoom(INDIA_BOUNDS, false);
+      map.setMinZoom(fitZoom);
+      map.fitBounds(INDIA_BOUNDS, { animate: true });
+      syncMapLock();
+    }
     function initMap() {
       map = L.map('map', {
         zoomControl: false,
         attributionControl: false,
-        dragging: true,
+        dragging: false,
         scrollWheelZoom: true,
         doubleClickZoom: true,
         touchZoom: true,
         boxZoom: true,
         keyboard: true,
+        maxBounds: PAN_BOUNDS,
+        maxBoundsViscosity: 0.9,
+        worldCopyJump: false,
+        maxZoom: 18,
         zoomSnap: 0.25,
-        zoomDelta: 0.25,
-        wheelPxPerZoomLevel: 75, // slow scroll zoom speed for premium control
-        wheelDebounceTime: 80
+        zoomDelta: 0.5,
+        wheelPxPerZoomLevel: 90,
+        wheelDebounceTime: 100
       });
-      map.fitBounds([[8.0, 68.0], [37.0, 97.5]]);
+      map.fitBounds(INDIA_BOUNDS, { animate: false });
+      syncMapLock();
+      map.on('zoomend', syncMapLock);
+      map.on('moveend', clampCenterToIndia);
+      map.on('mousemove', (e) => {
+        map.options.scrollWheelZoom = INDIA_BOUNDS.contains(e.latlng) ? true : 'center';
+      });
+      window.addEventListener('resize', () => {
+        if (!map) return;
+        const prevMin = map.getMinZoom();
+        const wasLocked = map.getZoom() <= prevMin + 0.05;
+        map.invalidateSize({ animate: false });
+        const newMin = map.getBoundsZoom(INDIA_BOUNDS, false);
+        map.setMinZoom(newMin);
+        if (wasLocked || map.getZoom() < newMin) {
+          map.fitBounds(INDIA_BOUNDS, { animate: false });
+        }
+        syncMapLock();
+      });
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-        maxZoom: 19
+        maxZoom: 18,
+        noWrap: true
       }).addTo(map);
       L.tileLayer('https://tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png', {
         attribution: '&copy; <a href="https://www.openrailwaymap.org">OpenRailwayMap</a>',
-        maxZoom: 19, opacity: 0.65
+        maxZoom: 18,
+        opacity: 0.65,
+        noWrap: true
       }).addTo(map);
+      const borderRenderer = L.canvas({ padding: 0.5 });
       fetch('assets/india-composite.geojson')
         .then(res => res.json())
         .then(geoData => {
           L.geoJSON(geoData, {
+            renderer: borderRenderer,
+            interactive: false,
+            smoothFactor: 1.5,
             style: {
-              color: '#ef4444',
-              weight: 2.5,
-              opacity: 0.9,
-              fillColor: 'rgba(239, 68, 68, 0.02)',
-              fillOpacity: 0.05
+              color: '#dc2626',
+              weight: 1.1,
+              opacity: 0.55,
+              fill: false,
+              lineJoin: 'round',
+              lineCap: 'round'
             }
           }).addTo(map);
         });
@@ -2211,11 +2292,11 @@
           map.fitBounds(L.latLngBounds(coords), { padding: [40, 40], maxZoom: 11, animate: true });
         } else {
           // If all stations are shown (no filters), reset to standard India bounds
-          map.fitBounds([[8.0, 68.0], [37.0, 97.5]], { animate: true });
+          map.fitBounds(INDIA_BOUNDS, { animate: false });
         }
       } else {
         // Reset to original India bounds
-        map.fitBounds([[8.0, 68.0], [37.0, 97.5]], { animate: true });
+        map.fitBounds(INDIA_BOUNDS, { animate: false });
       }
     }
     function updateLegend(colorBy) {
